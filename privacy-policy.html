@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Accordario</title>
+<style>
+  :root {
+    --bg: #0f1014;
+    --surface: #181a20;
+    --line: #2a2d36;
+    --fg: #f3f4f6;
+    --muted: #9aa0ad;
+    --accent: #ff9f43;
+    --accent-soft: #2b2116;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f2f3f6;
+      --surface: #ffffff;
+      --line: #dcdde4;
+      --fg: #141418;
+      --muted: #585966;
+      --accent: #ff9f43;
+      --accent-soft: #fff2e3;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    padding: 32px 18px 64px;
+  }
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 26px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: .02em;
+    margin-bottom: 6px;
+  }
+  .pick {
+    width: 24px;
+    height: 24px;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  h1 {
+    margin: 4px 0 6px;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 22px;
+  }
+  .lang-nav {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .lang-nav a {
+    text-decoration: none;
+    color: var(--fg);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 26px 0 8px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+  section > h2:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+  }
+  p, ul {
+    margin: 0 0 12px;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--bg);
+    padding: 2px 6px;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+  }
+  .divider {
+    margin: 36px 0;
+    border: 0;
+    border-top: 2px dashed var(--line);
+  }
+  .note {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 14px;
+    margin: 14px 0;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg class="pick" viewBox="28 28 52 52" aria-hidden="true">
+      <path fill="currentColor" fill-rule="evenodd" d="M54,29.5 C68.2,29.5 78.2,34.6 78.2,45.6 C78.2,57.6 66.5,71.2 58.6,77.2 C55.9,79.2 52.1,79.2 49.4,77.2 C41.5,71.2 29.8,57.6 29.8,45.6 C29.8,34.6 39.8,29.5 54,29.5 Z M52.3,38.4 C52.3,36.6 54.0,35.8 55.7,36.6 C60.8,39.0 65.8,41.6 66.2,47.2 C66.4,49.2 64.2,49.9 62.9,48.4 C61.2,46.4 59.1,44.4 56.1,43.7 V58.8 C56.1,62.2 52.8,64.8 48.8,64.8 C44.9,64.8 42.3,62.4 42.5,59.2 C42.7,56.0 46.1,53.4 50.1,53.7 C50.9,53.8 51.6,54.0 52.3,54.3 Z"/>
+    </svg>
+    <span>ACCORDARIO</span>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">App: <strong>Accordario</strong> (<code>it.accordario.app</code>) &middot; Developer: <strong>Lorenzo Z.</strong> &middot; Last updated: November 28, 2026</p>
+
+  <nav class="lang-nav" aria-label="Language">
+    <a href="#en">English</a>
+    <a href="#it">Italiano</a>
+  </nav>
+
+  <section id="en">
+    <h2>1. Overview</h2>
+    <p><strong>Accordario</strong> is an offline classical guitar chord reference and tuner app. Your privacy is fully respected: the app does not require registration, does not display advertisements, does not use analytics or tracking SDKs, and does not collect, sell, or share personal data.</p>
+
+    <h2>2. Data Collection &amp; Local Storage</h2>
+    <p>Accordario does <strong>not</strong> transmit any personal information to the developer or third-party servers. All app features work offline on your device.</p>
+    <p>Preferences such as selected theme, app language, note naming system, left-handed mode, and favorite chords are stored exclusively in local storage on your device and are never uploaded externally.</p>
+
+    <h2>3. Microphone Permission (<code>RECORD_AUDIO</code>)</h2>
+    <p>Accordario requests access to your device microphone <strong>only</strong> when you actively start the Guided Microphone Tuner. Audio input is analyzed strictly in real time on your device to detect pitch frequency and guide tuning.</p>
+    <div class="note">
+      <strong>No recording or upload:</strong> Microphone audio is never recorded, saved to files, or transmitted over any network. You can deny or revoke microphone permission at any time in Android Settings and still use the chords library and by-ear tuner.
+    </div>
+
+    <h2>4. In-App Purchases (Google Play Billing)</h2>
+    <p>Accordario offers a single one-time optional purchase (<strong>Accordario Pro</strong>, product ID <code>accordario_pro</code>) processed exclusively through <strong>Google Play Billing</strong>. Payment details, billing information, and purchase history are handled directly by Google LLC in accordance with Google's Privacy Policy. The app only receives purchase verification status from Google Play to unlock Pro features.</p>
+
+    <h2>5. Other App Permissions</h2>
+    <ul>
+      <li><code>INTERNET</code>: Used solely by the Google Play Billing service to process or restore the Accordario Pro purchase. The app itself makes no external network connections.</li>
+      <li><code>MODIFY_AUDIO_SETTINGS</code>: Used to manage local audio playback and focus while playing chords or tuner tones.</li>
+      <li><code>VIBRATE</code>: Used for subtle haptic feedback when a string is detected in tune.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Accordario does not knowingly collect any personal information from anyone, including children under 13 (or the applicable age in your region).</p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>If this Privacy Policy is updated in the future, the revised version will be posted on this page with an updated date.</p>
+    <p>For any privacy questions, please contact the developer at: <strong>[INSERT-YOUR-CONTACT-EMAIL]</strong>.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="it" lang="it">
+    <h2>1. Informazioni generali</h2>
+    <p><strong>Accordario</strong> è un'app offline di accordi e accordatura per chitarra classica. La tua privacy è pienamente rispettata: l'app non richiede registrazione, non contiene pubblicità, non utilizza strumenti di analisi o tracciamento e non raccoglie, vende né condivide dati personali.</p>
+
+    <h2>2. Raccolta dati e archiviazione locale</h2>
+    <p>Accordario <strong>non</strong> trasmette alcuna informazione personale allo sviluppatore né a server esterni. Tutte le funzionalità principali operano offline sul dispositivo.</p>
+    <p>Le preferenze dell'utente (tema scelto, lingua dell'app, notazione delle note, modalità mancino e accordi preferiti) vengono salvate esclusivamente nella memoria locale del dispositivo e non vengono mai inviate all'esterno.</p>
+
+    <h2>3. Permesso Microfono (<code>RECORD_AUDIO</code>)</h2>
+    <p>Accordario richiede l'accesso al microfono <strong>solo</strong> quando attivi manualmente l'Accordatore guidato. Il segnale audio viene analizzato esclusivamente in tempo reale sul dispositivo per rilevare l'intonazione della corda.</p>
+    <div class="note">
+      <strong>Nessuna registrazione o invio:</strong> l'audio del microfono non viene mai registrato, salvato in file né trasmesso in rete. Puoi negare o revocare il permesso microfono in qualsiasi momento dalle Impostazioni di Android continuando a usare il prontuario accordi e l'accordatore a orecchio.
+    </div>
+
+    <h2>4. Acquisti In-App (Google Play Billing)</h2>
+    <p>Accordario offre un unico acquisto opzionale una-tantum (<strong>Accordario Pro</strong>, ID prodotto <code>accordario_pro</code>) gestito esclusivamente tramite <strong>Google Play Billing</strong>. I dati di pagamento e la fatturazione sono trattati direttamente da Google LLC secondo la Privacy Policy di Google. L'app riceve da Google Play soltanto lo stato di verifica della licenza per sbloccare le funzioni Pro.</p>
+
+    <h2>5. Altri permessi utilizzati</h2>
+    <ul>
+      <li><code>INTERNET</code>: utilizzato esclusivamente dal servizio Google Play Billing per completare o ripristinare l'acquisto Pro. L'app non effettua altre connessioni di rete.</li>
+      <li><code>MODIFY_AUDIO_SETTINGS</code>: utilizzato per la gestione dell'audio e del focus audio durante la riproduzione degli accordi o delle note di riferimento.</li>
+      <li><code>VIBRATE</code>: utilizzato per un breve feedback aptico quando una corda risulta intonata.</li>
+    </ul>
+
+    <h2>6. Privacy dei minori</h2>
+    <p>Accordario non raccoglie consapevolmente dati personali da alcun utente, inclusi i minori.</p>
+
+    <h2>7. Aggiornamenti e contatti</h2>
+    <p>Eventuali aggiornamenti futuri della presente Privacy Policy saranno pubblicati su questa pagina con la data di modifica aggiornata.</p>
+    <p>Per qualsiasi domanda sulla privacy puoi contattare lo sviluppatore all'indirizzo: <strong>[INSERISCI-LA-TUA-EMAIL]</strong>.</p>
+  </section>
+</main>
+</body>
+</html>
