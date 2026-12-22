@@ -12,6 +12,7 @@
     --fg: #f3f4f6;
     --muted: #9aa0ad;
     --accent: #ff9f43;
+    --accent-txt: #ff9f43;
     --accent-ink: #1b1004;
     --accent-soft: #2b2116;
   }
@@ -23,6 +24,7 @@
       --fg: #141418;
       --muted: #585966;
       --accent: #ff9f43;
+      --accent-txt: #9e4300;
       --accent-ink: #1b1004;
       --accent-soft: #fff2e3;
     }
@@ -55,7 +57,7 @@
   .pick {
     width: 24px;
     height: 24px;
-    color: var(--accent);
+    color: var(--accent-txt);
     flex-shrink: 0;
   }
   h1 {
@@ -104,7 +106,7 @@
     font-weight: 700;
     letter-spacing: .04em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--accent-txt);
     margin-bottom: 6px;
   }
   h2 {
@@ -128,7 +130,7 @@
     margin-bottom: 6px;
   }
   a.mail {
-    color: var(--accent);
+    color: var(--accent-txt);
     font-weight: 700;
     text-decoration: none;
   }
@@ -169,7 +171,7 @@
   </div>
 
   <h1 id="pageTitle">Privacy Policy</h1>
-  <p class="meta">App: <strong id="appNameMeta">Accordario: Guitar &amp; Tuner</strong> (<code>it.accordario.app</code>) &middot; Developer: <strong>Lorenzo Zanini</strong> &middot; Last updated: 2026-12-20</p>
+  <p class="meta">App: <strong id="appNameMeta">Accordario: Guitar &amp; Tuner</strong> (<code>it.accordario.app</code>) &middot; Developer: <strong>Lorenzo Zanini</strong> &middot; Last updated: 2026-12-22</p>
 
   <nav class="lang-nav" id="langNav" aria-label="Language">
     <a href="#en" data-lang="en">English</a>
@@ -193,8 +195,8 @@
     <p><strong>Accordario: Guitar &amp; Tuner</strong> (also referred to as <strong>Accordario</strong>) is an offline guitar chords reference, tuner, and metronome app. Your privacy is fully respected: the app does not require registration, does not display advertisements, does not use analytics or tracking SDKs, and does not collect, sell, or share personal data.</p>
 
     <h2>2. Data Collection &amp; Local Storage</h2>
-    <p>Accordario does <strong>not</strong> collect personal information and has no user accounts. All features work offline on your device. The only network request made by the app itself is the one-time Pro activation described in section 4.</p>
-    <p>Preferences such as theme, app language, note naming system, left-handed mode, favorites, custom tuning, A4 calibration (432/440/442 Hz), tuner vibration and metronome settings (BPM, time signature, subdivisions, sound, accent, volume and vibration) are stored exclusively in local storage on your device and are never uploaded externally.</p>
+    <p>Accordario does <strong>not</strong> collect personal information and has no user accounts. All musical features work offline on your device. Network connections are limited to Google Play Billing (which checks product price and license status on startup and resume, including for free users) and the Pro verification/content refresh service described in section 4.</p>
+    <p>Preferences such as theme, app language, note naming system, left-handed mode, favorites, selected and custom tuning, A4 calibration (432/440/442 Hz), tuner vibration and metronome settings (BPM, time signature, subdivisions, sound, accent, volume and vibration) are stored exclusively in local storage on your device and are never uploaded externally.</p>
     <p><strong>Settings backup:</strong> in Settings you can export your settings and favorites to a file. The file is created only when you tap Export and is saved where you choose using the Android file picker; the app does not send it anywhere. Import reads only the file you select. The Pro purchase is not included in the file and is restored through Google Play.</p>
     <p><strong>Sounds:</strong> guitar sounds (recorded samples) and the metronome sounds are included inside the app and played locally on your device; the app does not download them from the Internet. Their authors and licences are listed in the app under “Open source licenses”.</p>
 
@@ -205,12 +207,12 @@
     </div>
 
     <h2>4. In-App Purchases (Google Play Billing)</h2>
-    <p>Accordario offers a single one-time optional purchase (<strong>Accordario Pro</strong>, product ID <code>accordario_pro</code>) processed exclusively through <strong>Google Play Billing</strong>. Payment details, billing information, and purchase history are handled directly by Google LLC in accordance with <a class="mail" href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app only receives purchase verification status from Google Play to unlock Pro features.</p>
-    <p><strong>Pro activation:</strong> after the purchase, the app sends the purchase token issued by Google Play and a <strong>Google Play Integrity</strong> verdict to the developer's verification service, hosted on Google Firebase (Google Cloud, EU region). The service only checks with Google that the purchase is valid and that the app is the genuine version from Google Play, then returns the Pro content, which is stored encrypted on your device. This happens once (or again after reinstalling the app). No name, email address or advertising identifier is sent; the service keeps no data apart from technical logs (which may include the IP address) retained for up to 30 days for security purposes.</p>
+    <p>Accordario offers a single one-time optional purchase (<strong>Accordario Pro</strong>, product ID <code>accordario_pro</code>) processed exclusively through <strong>Google Play Billing</strong>. On startup and when returning to the app, Google Play Billing checks the localized product price and purchase status (including for free users). Payment details, billing information, and purchase history are handled directly by Google LLC in accordance with <a class="mail" href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app only receives purchase verification status from Google Play to unlock Pro features.</p>
+    <p><strong>Pro activation &amp; content updates:</strong> after the purchase, the app sends the purchase token issued by Google Play and a <strong>Google Play Integrity</strong> verdict to the developer's verification service, hosted on Google Firebase (Google Cloud, EU region). The service only checks with Google that the purchase is valid and that the app is the genuine version from Google Play, then returns the Pro content, which is stored encrypted on your device. This request occurs on initial activation and again only when needed — for example after reinstalling the app, when a newer app update requires refreshed Pro content (retrying at most once per minute while online if cached content is outdated), or if the local Android Keystore key is reset. No name, email address or advertising identifier is sent; the service keeps no data apart from technical logs (which may include the IP address) retained for up to 30 days for security purposes.</p>
 
     <h2>5. Other App Permissions</h2>
     <ul>
-      <li><code>INTERNET</code>: Used by Google Play Billing to process or restore the Pro purchase and, only for the one-time Pro activation, to contact the verification service described in section 4. The app makes no other network connections.</li>
+      <li><code>INTERNET</code>: Used by Google Play Billing to read pricing and process or restore the Pro purchase, and to contact the verification service described in section 4 for Pro activation or content updates. The app makes no other network connections.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: Used to manage local audio playback and focus while playing chords, reference tones, or metronome clicks.</li>
       <li><code>VIBRATE</code>: Used for subtle haptic feedback when a string is detected in tune and for optional vibration on beat 1 of the metronome.</li>
     </ul>
@@ -240,8 +242,8 @@
     <p><strong>Accordario: Chitarra &amp; Tuner</strong> (indicata anche come <strong>Accordario</strong>) è un'app offline di accordi, accordatore e metronomo per chitarra. La tua privacy è pienamente rispettata: l'app non richiede registrazione, non contiene pubblicità, non utilizza strumenti di analisi o tracciamento e non raccoglie, vende né condivide dati personali.</p>
 
     <h2>2. Raccolta dati e archiviazione locale</h2>
-    <p>Accordario <strong>non</strong> raccoglie informazioni personali e non prevede account. Tutte le funzionalità operano offline sul dispositivo. L'unica connessione di rete effettuata dall'app è l'attivazione una tantum di Pro descritta nella sezione 4.</p>
-    <p>Le preferenze dell'utente (tema scelto, lingua dell'app, notazione delle note, modalità mancino, preferiti, accordatura personalizzata, calibrazione A4 a 432/440/442 Hz, vibrazione dell'accordatore e impostazioni del metronomo come BPM, tempo, suddivisioni, suono, accento, volume e vibrazione) vengono salvate esclusivamente nella memoria locale del dispositivo e non vengono mai inviate all'esterno.</p>
+    <p>Accordario <strong>non</strong> raccoglie informazioni personali e non prevede account. Tutte le funzionalità musicali operano offline sul dispositivo. Le connessioni di rete si limitano a Google Play Billing (che controlla prezzo del prodotto e stato della licenza all'avvio e al ritorno nell'app, anche per gli utenti gratuiti) e al servizio di verifica/aggiornamento dei contenuti Pro descritto nella sezione 4.</p>
+    <p>Le preferenze dell'utente (tema scelto, lingua dell'app, notazione delle note, modalità mancino, preferiti, accordatura scelta e personalizzata, calibrazione A4 a 432/440/442 Hz, vibrazione dell'accordatore e impostazioni del metronomo come BPM, tempo, suddivisioni, suono, accento, volume e vibrazione) vengono salvate esclusivamente nella memoria locale del dispositivo e non vengono mai inviate all'esterno.</p>
     <p><strong>Backup delle impostazioni:</strong> nelle Impostazioni puoi esportare impostazioni e preferiti in un file. Il file viene creato solo quando premi Esporta e viene salvato dove scegli tu con il selettore di file di Android; l'app non lo invia da nessuna parte. Importa legge solo il file che selezioni. L'acquisto Pro non è incluso nel file e si ripristina tramite Google Play.</p>
     <p><strong>Suoni:</strong> i suoni della chitarra (campioni registrati) e i suoni del metronomo sono inclusi nell'app e riprodotti in locale sul dispositivo; l'app non li scarica da Internet. Autori e licenze sono indicati nell'app alla voce “Licenze open source”.</p>
 
@@ -252,12 +254,12 @@
     </div>
 
     <h2>4. Acquisti In-App (Google Play Billing)</h2>
-    <p>Accordario offre un unico acquisto opzionale una-tantum (<strong>Accordario Pro</strong>, ID prodotto <code>accordario_pro</code>) gestito esclusivamente tramite <strong>Google Play Billing</strong>. I dati di pagamento e la fatturazione sono trattati direttamente da Google LLC secondo la <a class="mail" href="https://policies.google.com/privacy">Privacy Policy di Google</a>. L'app riceve da Google Play soltanto lo stato di verifica della licenza per sbloccare le funzioni Pro.</p>
-    <p><strong>Attivazione di Pro:</strong> dopo l'acquisto, l'app invia il token d'acquisto rilasciato da Google Play e un verdetto <strong>Google Play Integrity</strong> al servizio di verifica dello sviluppatore, ospitato su Google Firebase (Google Cloud, regione UE). Il servizio verifica con Google soltanto che l'acquisto sia valido e che l'app sia la versione originale di Google Play, poi restituisce i contenuti Pro, che vengono salvati cifrati sul dispositivo. Avviene una sola volta (o di nuovo dopo una reinstallazione). Non vengono inviati nome, email o identificativi pubblicitari; il servizio non conserva dati, a parte i log tecnici (che possono contenere l'indirizzo IP) mantenuti fino a 30 giorni per motivi di sicurezza.</p>
+    <p>Accordario offre un unico acquisto opzionale una-tantum (<strong>Accordario Pro</strong>, ID prodotto <code>accordario_pro</code>) gestito esclusivamente tramite <strong>Google Play Billing</strong>. All'avvio e al ritorno nell'app, Google Play Billing controlla il prezzo localizzato e lo stato degli acquisti (anche per gli utenti gratuiti). I dati di pagamento e la fatturazione sono trattati direttamente da Google LLC secondo la <a class="mail" href="https://policies.google.com/privacy">Privacy Policy di Google</a>. L'app riceve da Google Play soltanto lo stato di verifica della licenza per sbloccare le funzioni Pro.</p>
+    <p><strong>Attivazione e aggiornamenti di Pro:</strong> dopo l'acquisto, l'app invia il token d'acquisto rilasciato da Google Play e un verdetto <strong>Google Play Integrity</strong> al servizio di verifica dello sviluppatore, ospitato su Google Firebase (Google Cloud, regione UE). Il servizio verifica con Google soltanto che l'acquisto sia valido e che l'app sia la versione originale di Google Play, poi restituisce i contenuti Pro, che vengono salvati cifrati sul dispositivo. Questa richiesta avviene alla prima attivazione e di nuovo solo quando necessario — ad esempio dopo una reinstallazione, quando un aggiornamento dell'app richiede contenuti Pro più recenti (con un nuovo tentativo al massimo una volta al minuto in presenza di rete se la cache è datata) o in caso di rigenerazione della chiave locale di Android Keystore. Non vengono inviati nome, email o identificativi pubblicitari; il servizio non conserva dati, a parte i log tecnici (che possono contenere l'indirizzo IP) mantenuti fino a 30 giorni per motivi di sicurezza.</p>
 
     <h2>5. Altri permessi utilizzati</h2>
     <ul>
-      <li><code>INTERNET</code>: utilizzato da Google Play Billing per completare o ripristinare l'acquisto Pro e, solo per l'attivazione una tantum di Pro, per contattare il servizio di verifica descritto nella sezione 4. L'app non effettua altre connessioni di rete.</li>
+      <li><code>INTERNET</code>: utilizzato da Google Play Billing per leggere il prezzo e completare o ripristinare l'acquisto Pro, e per contattare il servizio di verifica descritto nella sezione 4 per l'attivazione o l'aggiornamento dei contenuti Pro. L'app non effettua altre connessioni di rete.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: utilizzato per la gestione dell'audio e del focus audio durante la riproduzione degli accordi, delle note di riferimento o dei battiti del metronomo.</li>
       <li><code>VIBRATE</code>: utilizzato per un breve feedback aptico quando una corda risulta intonata e per la vibrazione opzionale sul 1° battito del metronomo.</li>
     </ul>
@@ -287,8 +289,8 @@
     <p><strong>Accordario: Guitarra &amp; Tuner</strong> (también conocida como <strong>Accordario</strong>) es una aplicación sin conexión de acordes, afinador y metrónomo para guitarra. Respetamos plenamente tu privacidad: la app no requiere registro, no muestra anuncios, no utiliza SDK de análisis ni seguimiento y no recopila, vende ni comparte datos personales.</p>
 
     <h2>2. Recopilación de datos y almacenamiento local</h2>
-    <p>Accordario <strong>no</strong> recopila información personal ni requiere cuentas de usuario. Todas las funciones operan sin conexión en tu dispositivo. La única conexión de red que realiza la app es la activación única de Pro descrita en la sección 4.</p>
-    <p>Las preferencias (tema elegido, idioma de la app, nomenclatura de notas, modo zurdo, favoritos, afinación personalizada, calibración A4 de 432/440/442 Hz, vibración del afinador y ajustes del metrónomo como BPM, compás, subdivisiones, sonido, acento, volumen y vibración) se guardan únicamente en el almacenamiento local del dispositivo y nunca se envían al exterior.</p>
+    <p>Accordario <strong>no</strong> recopila información personal ni requiere cuentas de usuario. Todas las funciones musicales operan sin conexión en tu dispositivo. Las conexiones de red se limitan a Google Play Billing (que comprueba el precio del producto y el estado de la licencia al iniciar y reanudar la app, incluso para usuarios gratuitos) y al servicio de verificación/actualización de Pro descrito en la sección 4.</p>
+    <p>Las preferencias (tema elegido, idioma de la app, nomenclatura de notas, modo zurdo, favoritos, afinación seleccionada y personalizada, calibración A4 de 432/440/442 Hz, vibración del afinador y ajustes del metrónomo como BPM, compás, subdivisiones, sonido, acento, volumen y vibración) se guardan únicamente en el almacenamiento local del dispositivo y nunca se envían al exterior.</p>
     <p><strong>Copia de seguridad de los ajustes:</strong> en Ajustes puedes exportar tus ajustes y favoritos a un archivo. El archivo solo se crea cuando pulsas Exportar y se guarda donde elijas con el selector de archivos de Android; la app no lo envía a ningún sitio. Importar solo lee el archivo que selecciones. La compra Pro no se incluye en el archivo y se restaura a través de Google Play.</p>
     <p><strong>Sonidos:</strong> los sonidos de la guitarra (muestras grabadas) y los sonidos del metrónomo están incluidos en la app y se reproducen localmente en tu dispositivo; la app no los descarga de Internet. Sus autores y licencias figuran en la app, en “Licencias de código abierto”.</p>
 
@@ -299,12 +301,12 @@
     </div>
 
     <h2>4. Compras integradas (Google Play Billing)</h2>
-    <p>Accordario ofrece una única compra opcional de pago único (<strong>Accordario Pro</strong>, ID de producto <code>accordario_pro</code>) procesada exclusivamente mediante <strong>Google Play Billing</strong>. Los datos de pago y facturación son gestionados directamente por Google LLC conforme a la <a class="mail" href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. La app solo recibe el estado de verificación de la compra para desbloquear las funciones Pro.</p>
-    <p><strong>Activación de Pro:</strong> tras la compra, la app envía el token de compra emitido por Google Play y un veredicto de <strong>Google Play Integrity</strong> al servicio de verificación del desarrollador, alojado en Google Firebase (Google Cloud, región UE). El servicio solo comprueba con Google que la compra es válida y que la app es la versión original de Google Play, y después devuelve el contenido Pro, que se guarda cifrado en tu dispositivo. Ocurre una sola vez (o de nuevo tras reinstalar la app). No se envía nombre, correo electrónico ni identificador publicitario; el servicio no conserva datos, salvo registros técnicos (que pueden incluir la dirección IP) guardados hasta 30 días por motivos de seguridad.</p>
+    <p>Accordario ofrece una única compra opcional de pago único (<strong>Accordario Pro</strong>, ID de producto <code>accordario_pro</code>) procesada exclusivamente mediante <strong>Google Play Billing</strong>. Al iniciar y al volver a la app, Google Play Billing consulta el precio localizado y el estado de la compra (incluso para usuarios gratuitos). Los datos de pago y facturación son gestionados directamente por Google LLC conforme a la <a class="mail" href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. La app solo recibe el estado de verificación de la compra para desbloquear las funciones Pro.</p>
+    <p><strong>Activación y actualizaciones de Pro:</strong> tras la compra, la app envía el token de compra emitido por Google Play y un veredicto de <strong>Google Play Integrity</strong> al servicio de verificación del desarrollador, alojado en Google Firebase (Google Cloud, región UE). El servicio solo comprueba con Google que la compra es válida y que la app es la versión original de Google Play, y después devuelve el contenido Pro, que se guarda cifrado en tu dispositivo. Esto ocurre en la activación inicial y de nuevo solo cuando es necesario — por ejemplo tras reinstalar la app, cuando una actualización requiere contenidos Pro más recientes (reintentando como máximo una vez por minuto con conexión si la caché está desactualizada) o si se restablece la clave local de Android Keystore. No se envía nombre, correo electrónico ni identificador publicitario; el servicio no conserva datos, salvo registros técnicos (que pueden incluir la dirección IP) guardados hasta 30 días por motivos de seguridad.</p>
 
     <h2>5. Otros permisos utilizados</h2>
     <ul>
-      <li><code>INTERNET</code>: utilizado por Google Play Billing para procesar o restaurar la compra Pro y, solo para la activación única de Pro, para contactar con el servicio de verificación descrito en la sección 4. La app no realiza otras conexiones de red.</li>
+      <li><code>INTERNET</code>: utilizado por Google Play Billing para leer el precio y procesar o restaurar la compra Pro, y para contactar con el servicio de verificación descrito en la sección 4 para activar o actualizar el contenido Pro. La app no realiza otras conexiones de red.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: utilizado para gestionar la reproducción de audio y el foco de audio al reproducir acordes, notas de referencia o pulsos del metrónomo.</li>
       <li><code>VIBRATE</code>: utilizado para ofrecer una ligera vibración cuando una cuerda está afinada y para la vibración opcional en el 1.er tiempo del metrónomo.</li>
     </ul>
@@ -334,8 +336,8 @@
     <p><strong>Accordario: Guitare &amp; Tuner</strong> (également appelée <strong>Accordario</strong>) est une application hors ligne d'accords, d'accordeur et de métronome pour guitare. Votre vie privée est pleinement respectée : l'application ne nécessite aucune inscription, n'affiche aucune publicité, n'utilise aucun outil d'analyse ou de suivi et ne collecte, ne vend ni ne partage aucune donnée personnelle.</p>
 
     <h2>2. Collecte de données et stockage local</h2>
-    <p>Accordario ne collecte <strong>aucune</strong> information personnelle et ne nécessite aucun compte. Toutes les fonctionnalités fonctionnent hors ligne sur votre appareil. La seule connexion réseau effectuée par l'application est l'activation unique de Pro décrite à la section 4.</p>
-    <p>Vos préférences (thème, langue de l'application, notation des notes, mode gaucher, favoris, accordage personnalisé, calibrage A4 à 432/440/442 Hz, vibration de l'accordeur et réglages du métronome tels que BPM, mesure, subdivisions, son, accent, volume et vibration) sont enregistrées uniquement dans le stockage local de votre appareil et ne sont jamais envoyées vers l'extérieur.</p>
+    <p>Accordario ne collecte <strong>aucune</strong> information personnelle et ne nécessite aucun compte. Toutes les fonctionnalités musicales fonctionnent hors ligne sur votre appareil. Les connexions réseau se limitent à Google Play Billing (qui vérifie le prix du produit et le statut de licence au démarrage et à la reprise, y compris pour les utilisateurs gratuits) et au service de vérification/mise à jour Pro décrit à la section 4.</p>
+    <p>Vos préférences (thème, langue de l'application, notation des notes, mode gaucher, favoris, accordage choisi et personnalisé, calibrage A4 à 432/440/442 Hz, vibration de l'accordeur et réglages du métronome tels que BPM, mesure, subdivisions, son, accent, volume et vibration) sont enregistrées uniquement dans le stockage local de votre appareil et ne sont jamais envoyées vers l'extérieur.</p>
     <p><strong>Sauvegarde des réglages :</strong> dans les Paramètres, vous pouvez exporter vos réglages et favoris dans un fichier. Le fichier n'est créé que lorsque vous appuyez sur Exporter et il est enregistré à l'emplacement de votre choix via le sélecteur de fichiers Android ; l'application ne l'envoie nulle part. Importer lit uniquement le fichier que vous sélectionnez. L'achat Pro n'est pas inclus dans le fichier et se restaure via Google Play.</p>
     <p><strong>Sons :</strong> les sons de guitare (échantillons enregistrés) et les sons du métronome sont inclus dans l'application et joués localement sur votre appareil ; l'application ne les télécharge pas depuis Internet. Leurs auteurs et licences sont indiqués dans l'application, sous « Licences open source ».</p>
 
@@ -346,12 +348,12 @@
     </div>
 
     <h2>4. Achats intégrés (Google Play Billing)</h2>
-    <p>Accordario propose un unique achat optionnel sans abonnement (<strong>Accordario Pro</strong>, ID produit <code>accordario_pro</code>) traité exclusivement via <strong>Google Play Billing</strong>. Les informations de paiement et de facturation sont gérées directement par Google LLC conformément à la <a class="mail" href="https://policies.google.com/privacy">politique de confidentialité de Google</a>. L'application reçoit uniquement le statut de vérification de la licence pour débloquer les fonctions Pro.</p>
-    <p><strong>Activation de Pro :</strong> après l'achat, l'application envoie le jeton d'achat émis par Google Play et un verdict <strong>Google Play Integrity</strong> au service de vérification du développeur, hébergé sur Google Firebase (Google Cloud, région UE). Le service vérifie uniquement auprès de Google que l'achat est valide et que l'application est la version authentique de Google Play, puis renvoie le contenu Pro, enregistré de façon chiffrée sur votre appareil. Cela se produit une seule fois (ou à nouveau après une réinstallation). Aucun nom, adresse e-mail ni identifiant publicitaire n'est envoyé ; le service ne conserve aucune donnée, hormis des journaux techniques (pouvant contenir l'adresse IP) gardés jusqu'à 30 jours pour des raisons de sécurité.</p>
+    <p>Accordario propose un unique achat optionnel sans abonnement (<strong>Accordario Pro</strong>, ID produit <code>accordario_pro</code>) traité exclusivement via <strong>Google Play Billing</strong>. Au démarrage et à la reprise de l'application, Google Play Billing vérifie le prix localisé et le statut d'achat (y compris pour les utilisateurs gratuits). Les informations de paiement et de facturation sont gérées directement par Google LLC conformément à la <a class="mail" href="https://policies.google.com/privacy">politique de confidentialité de Google</a>. L'application reçoit uniquement le statut de vérification de la licence pour débloquer les fonctions Pro.</p>
+    <p><strong>Activation et mises à jour de Pro :</strong> après l'achat, l'application envoie le jeton d'achat émis par Google Play et un verdict <strong>Google Play Integrity</strong> au service de vérification du développeur, hébergé sur Google Firebase (Google Cloud, région UE). Le service vérifie uniquement auprès de Google que l'achat est valide et que l'application est la version authentique de Google Play, puis renvoie le contenu Pro, enregistré de façon chiffrée sur votre appareil. Cette requête a lieu lors de la première activation et de nouveau uniquement si nécessaire — par exemple après une réinstallation, lorsqu'une mise à jour requiert un contenu Pro plus récent (avec au plus une nouvelle tentative par minute en ligne si le cache est obsolète) ou si la clé locale Android Keystore est réinitialisée. Aucun nom, adresse e-mail ni identifiant publicitaire n'est envoyé ; le service ne conserve aucune donnée, hormis des journaux techniques (pouvant contenir l'adresse IP) gardés jusqu'à 30 jours pour des raisons de sécurité.</p>
 
     <h2>5. Autres autorisations utilisées</h2>
     <ul>
-      <li><code>INTERNET</code> : utilisé par Google Play Billing pour traiter ou restaurer l'achat Pro et, uniquement pour l'activation unique de Pro, pour contacter le service de vérification décrit à la section 4. L'application n'effectue aucune autre connexion réseau.</li>
+      <li><code>INTERNET</code> : utilisé par Google Play Billing pour lire le prix et traiter ou restaurer l'achat Pro, et pour contacter le service de vérification décrit à la section 4 lors de l'activation ou de la mise à jour du contenu Pro. L'application n'effectue aucune autre connexion réseau.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code> : utilisé pour gérer la lecture audio et le focus audio lors de l'écoute des accords, des notes de référence ou des clics du métronome.</li>
       <li><code>VIBRATE</code> : utilisé pour un bref retour haptique lorsqu'une corde est accordée et pour la vibration optionnelle sur le 1er temps du métronome.</li>
     </ul>
@@ -381,8 +383,8 @@
     <p><strong>Accordario: Violão e Afinador</strong> (também chamado de <strong>Accordario</strong>) é um aplicativo offline de acordes, afinador e metrônomo para violão e guitarra. Sua privacidade é totalmente respeitada: o app não exige cadastro, não exibe anúncios, não utiliza SDKs de análise ou rastreamento e não coleta, vende nem compartilha dados pessoais.</p>
 
     <h2>2. Coleta de dados e armazenamento local</h2>
-    <p>O Accordario <strong>não</strong> coleta informações pessoais nem exige contas de usuário. Todas as funções operam offline no seu dispositivo. A única conexão de rede feita pelo app é a ativação única do Pro descrita na seção 4.</p>
-    <p>Suas preferências (tema escolhido, idioma do app, notação das notas, modo canhoto, favoritos, afinação personalizada, calibração A4 em 432/440/442 Hz, vibração do afinador e configurações do metrônomo como BPM, compasso, subdivisões, som, acento, volume e vibração) ficam armazenadas exclusivamente no armazenamento local do dispositivo e nunca são enviadas externamente.</p>
+    <p>O Accordario <strong>não</strong> coleta informações pessoais nem exige contas de usuário. Todas as funções musicais operam offline no seu dispositivo. As conexões de rede limitam-se ao Google Play Billing (que consulta preço e status da licença ao abrir e retomar o app, inclusive para usuários gratuitos) e ao serviço de verificação/atualização do Pro descrito na seção 4.</p>
+    <p>Suas preferências (tema escolhido, idioma do app, notação das notas, modo canhoto, favoritos, afinação selecionada e personalizada, calibração A4 em 432/440/442 Hz, vibração do afinador e configurações do metrônomo como BPM, compasso, subdivisões, som, acento, volume e vibração) ficam armazenadas exclusivamente no armazenamento local do dispositivo e nunca são enviadas externamente.</p>
     <p><strong>Backup das configurações:</strong> nas Configurações você pode exportar suas configurações e favoritos para um arquivo. O arquivo só é criado quando você toca em Exportar e é salvo onde você escolher pelo seletor de arquivos do Android; o app não o envia para lugar nenhum. Importar lê apenas o arquivo que você selecionar. A compra Pro não está incluída no arquivo e é restaurada pelo Google Play.</p>
     <p><strong>Sons:</strong> os sons do violão (amostras gravadas) e os sons do metrônomo estão incluídos no app e são reproduzidos localmente no seu dispositivo; o app não os baixa da Internet. Autores e licenças estão indicados no app, em “Licenças de código aberto”.</p>
 
@@ -393,12 +395,12 @@
     </div>
 
     <h2>4. Compras no aplicativo (Google Play Billing)</h2>
-    <p>O Accordario oferece uma única compra opcional de pagamento único (<strong>Accordario Pro</strong>, ID do produto <code>accordario_pro</code>) processada exclusivamente pelo <strong>Google Play Billing</strong>. Dados de pagamento e cobrança são tratados diretamente pela Google LLC de acordo com a <a class="mail" href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. O app recebe apenas o status de verificação da compra para liberar os recursos Pro.</p>
-    <p><strong>Ativação do Pro:</strong> após a compra, o app envia o token de compra emitido pelo Google Play e um veredito do <strong>Google Play Integrity</strong> ao serviço de verificação do desenvolvedor, hospedado no Google Firebase (Google Cloud, região UE). O serviço apenas confirma com o Google que a compra é válida e que o app é a versão original do Google Play e, em seguida, devolve o conteúdo Pro, que é salvo criptografado no seu dispositivo. Isso acontece uma única vez (ou novamente após reinstalar o app). Não são enviados nome, e-mail nem identificador de publicidade; o serviço não guarda dados, exceto registros técnicos (que podem incluir o endereço IP) mantidos por até 30 dias por motivos de segurança.</p>
+    <p>O Accordario oferece uma única compra opcional de pagamento único (<strong>Accordario Pro</strong>, ID do produto <code>accordario_pro</code>) processada exclusivamente pelo <strong>Google Play Billing</strong>. Ao abrir e retomar o app, o Google Play Billing consulta o preço localizado e o status da compra (inclusive para usuários gratuitos). Dados de pagamento e cobrança são tratados diretamente pela Google LLC de acordo com a <a class="mail" href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. O app recebe apenas o status de verificação da compra para liberar os recursos Pro.</p>
+    <p><strong>Ativação e atualizações do Pro:</strong> após a compra, o app envia o token de compra emitido pelo Google Play e um veredito do <strong>Google Play Integrity</strong> ao serviço de verificação do desenvolvedor, hospedado no Google Firebase (Google Cloud, região UE). O serviço apenas confirma com o Google que a compra é válida e que o app é a versão original do Google Play e, em seguida, devolve o conteúdo Pro, que é salvo criptografado no seu dispositivo. Isso ocorre na ativação inicial e novamente apenas quando necessário — por exemplo após reinstalar o app, quando uma atualização exige conteúdos Pro mais recentes (tentando novamente no máximo uma vez por minuto online se o cache estiver desatualizado) ou se a chave local do Android Keystore for redefinida. Não são enviados nome, e-mail nem identificador de publicidade; o serviço não guarda dados, exceto registros técnicos (que podem incluir o endereço IP) mantidos por até 30 dias por motivos de segurança.</p>
 
     <h2>5. Outras permissões utilizadas</h2>
     <ul>
-      <li><code>INTERNET</code>: usado pelo Google Play Billing para processar ou restaurar a compra Pro e, apenas para a ativação única do Pro, para contatar o serviço de verificação descrito na seção 4. O app não faz outras conexões de rede.</li>
+      <li><code>INTERNET</code>: usado pelo Google Play Billing para consultar preço e processar ou restaurar a compra Pro, e para contatar o serviço de verificação descrito na seção 4 na ativação ou atualização dos conteúdos Pro. O app não faz outras conexões de rede.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: usada para gerenciar a reprodução e o foco de áudio ao tocar acordes, notas de referência ou cliques do metrônomo.</li>
       <li><code>VIBRATE</code>: usada para fornecer uma vibração sutil quando a corda está afinada e para a vibração opcional no 1º tempo do metrônomo.</li>
     </ul>
@@ -428,8 +430,8 @@
     <p><strong>Accordario: Gitarre &amp; Tuner</strong> (auch <strong>Accordario</strong> genannt) ist eine Offline-App mit Gitarrenakkorden, Stimmgerät und Metronom. Deine Privatsphäre wird vollständig respektiert: Die App erfordert keine Registrierung, zeigt keine Werbung, verwendet keine Analyse- oder Tracking-SDKs und erfasst, verkauft oder teilt keine personenbezogenen Daten.</p>
 
     <h2>2. Datenerfassung &amp; lokale Speicherung</h2>
-    <p>Accordario erhebt <strong>keine</strong> personenbezogenen Daten und benötigt kein Benutzerkonto. Alle Funktionen arbeiten offline auf deinem Gerät. Die einzige Netzwerkverbindung der App ist die einmalige Pro-Aktivierung, die in Abschnitt 4 beschrieben ist.</p>
-    <p>Einstellungen wie Design, App-Sprache, Notenbezeichnung, Linkshänder-Modus, Favoriten, eigene Stimmungen, A4-Kalibrierung (432/440/442 Hz), Vibration des Stimmgeräts sowie Metronom-Einstellungen (BPM, Taktart, Unterteilungen, Klang, Akzent, Lautstärke und Vibration) werden ausschließlich lokal auf deinem Gerät gespeichert und niemals nach außen gesendet.</p>
+    <p>Accordario erhebt <strong>keine</strong> personenbezogenen Daten und benötigt kein Benutzerkonto. Alle musikalischen Funktionen arbeiten offline auf deinem Gerät. Netzwerkverbindungen beschränken sich auf Google Play Billing (das beim Start und beim Fortsetzen Preis und Lizenzstatus prüft, auch bei kostenloser Nutzung) sowie den in Abschnitt 4 beschriebenen Pro-Prüf- und Aktualisierungsdienst.</p>
+    <p>Einstellungen wie Design, App-Sprache, Notenbezeichnung, Linkshänder-Modus, Favoriten, gewählte und eigene Stimmungen, A4-Kalibrierung (432/440/442 Hz), Vibration des Stimmgeräts sowie Metronom-Einstellungen (BPM, Taktart, Unterteilungen, Klang, Akzent, Lautstärke und Vibration) werden ausschließlich lokal auf deinem Gerät gespeichert und niemals nach außen gesendet.</p>
     <p><strong>Sicherung der Einstellungen:</strong> In den Einstellungen kannst du deine Einstellungen und Favoriten in eine Datei exportieren. Die Datei wird nur erstellt, wenn du auf Exportieren tippst, und dort gespeichert, wo du sie mit der Android-Dateiauswahl ablegst; die App sendet sie nirgendwohin. Importieren liest nur die Datei, die du auswählst. Der Pro-Kauf ist nicht in der Datei enthalten und wird über Google Play wiederhergestellt.</p>
     <p><strong>Klänge:</strong> Die Gitarrenklänge (aufgenommene Samples) und die Klänge des Metronoms sind in der App enthalten und werden lokal auf deinem Gerät abgespielt; die App lädt sie nicht aus dem Internet. Urheber und Lizenzen sind in der App unter „Open-Source-Lizenzen“ aufgeführt.</p>
 
@@ -440,12 +442,12 @@
     </div>
 
     <h2>4. In-App-Käufe (Google Play Billing)</h2>
-    <p>Accordario bietet einen einmaligen optionalen Kauf (<strong>Accordario Pro</strong>, Produkt-ID <code>accordario_pro</code>), der ausschließlich über <strong>Google Play Billing</strong> abgewickelt wird. Zahlungs- und Abrechnungsdaten werden direkt von Google LLC gemäß den <a class="mail" href="https://policies.google.com/privacy">Datenschutzbestimmungen von Google</a> verarbeitet. Die App erhält lediglich den Verifizierungsstatus des Kaufs, um die Pro-Funktionen freizuschalten.</p>
-    <p><strong>Pro-Aktivierung:</strong> Nach dem Kauf sendet die App das von Google Play ausgestellte Kauf-Token und ein <strong>Google Play Integrity</strong>-Ergebnis an den Prüfdienst des Entwicklers, der auf Google Firebase (Google Cloud, Region EU) betrieben wird. Der Dienst prüft bei Google nur, ob der Kauf gültig ist und ob es sich um die originale App aus Google Play handelt, und liefert dann die Pro-Inhalte, die verschlüsselt auf deinem Gerät gespeichert werden. Das geschieht nur einmal (oder erneut nach einer Neuinstallation). Es werden weder Name noch E-Mail-Adresse oder Werbe-ID übertragen; der Dienst speichert keine Daten außer technischen Protokollen (die die IP-Adresse enthalten können), die aus Sicherheitsgründen bis zu 30 Tage aufbewahrt werden.</p>
+    <p>Accordario bietet einen einmaligen optionalen Kauf (<strong>Accordario Pro</strong>, Produkt-ID <code>accordario_pro</code>), der ausschließlich über <strong>Google Play Billing</strong> abgewickelt wird. Beim Start und beim Fortsetzen der App fragt Google Play Billing den lokalen Preis und den Kaufstatus ab (auch bei kostenloser Nutzung). Zahlungs- und Abrechnungsdaten werden direkt von Google LLC gemäß den <a class="mail" href="https://policies.google.com/privacy">Datenschutzbestimmungen von Google</a> verarbeitet. Die App erhält lediglich den Verifizierungsstatus des Kaufs, um die Pro-Funktionen freizuschalten.</p>
+    <p><strong>Pro-Aktivierung &amp; Inhaltsupdates:</strong> Nach dem Kauf sendet die App das von Google Play ausgestellte Kauf-Token und ein <strong>Google Play Integrity</strong>-Ergebnis an den Prüfdienst des Entwicklers, der auf Google Firebase (Google Cloud, Region EU) betrieben wird. Der Dienst prüft bei Google nur, ob der Kauf gültig ist und ob es sich um die originale App aus Google Play handelt, und liefert dann die Pro-Inhalte, die verschlüsselt auf deinem Gerät gespeichert werden. Dies geschieht bei der ersten Aktivierung und erneut nur bei Bedarf — etwa nach einer Neuinstallation, wenn ein App-Update aktualisierte Pro-Inhalte erfordert (bei veraltetem Cache höchstens ein neuer Versuch pro Minute bei bestehender Verbindung) oder wenn der lokale Android-Keystore-Schlüssel zurückgesetzt wird. Es werden weder Name noch E-Mail-Adresse oder Werbe-ID übertragen; der Dienst speichert keine Daten außer technischen Protokollen (die die IP-Adresse enthalten können), die aus Sicherheitsgründen bis zu 30 Tage aufbewahrt werden.</p>
 
     <h2>5. Weitere Berechtigungen</h2>
     <ul>
-      <li><code>INTERNET</code>: Wird von Google Play Billing verwendet, um den Pro-Kauf abzuwickeln oder wiederherzustellen, und nur für die einmalige Pro-Aktivierung, um den in Abschnitt 4 beschriebenen Prüfdienst zu kontaktieren. Die App stellt keine weiteren Netzwerkverbindungen her.</li>
+      <li><code>INTERNET</code>: Wird von Google Play Billing verwendet, um Preise abzurufen und den Pro-Kauf abzuwickeln oder wiederherzustellen, sowie für die Pro-Aktivierung bzw. Inhaltsupdates über den in Abschnitt 4 beschriebenen Prüfdienst. Die App stellt keine weiteren Netzwerkverbindungen her.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: Dient der Steuerung von Audiowiedergabe und Audiofokus beim Abspielen von Akkorden, Referenztönen oder Metronom-Klicks.</li>
       <li><code>VIBRATE</code>: Wird für ein dezentes haptisches Feedback verwendet, sobald eine Saite richtig gestimmt ist, sowie für die optionale Vibration auf Schlag 1 des Metronoms.</li>
     </ul>
@@ -475,8 +477,8 @@
     <p><strong>Accordario: ギター＆チューナー</strong>（以下 <strong>Accordario</strong>）は、オフラインで動作するギターコード辞典・チューナー・メトロノームアプリです。ユーザーのプライバシーを最大限に尊重し、アカウント登録は不要、広告は一切表示せず、解析・トラッキング用 SDK も使用していません。個人データの収集・販売・共有は一切行いません。</p>
 
     <h2>2. データの収集とローカル保存</h2>
-    <p>Accordario は個人情報を<strong>収集せず</strong>、アカウント登録も不要です。すべての機能は端末上でオフライン動作します。アプリ自体が行う通信は、セクション 4 で説明する Pro の一度きりの有効化のみです。</p>
-    <p>テーマ設定、アプリ言語、音名表記、左利きモード、お気に入り、カスタムチューニング、基準ピッチ A4（432/440/442 Hz）、チューナーのバイブレーション、メトロノーム設定（BPM・拍子・細分化・音色・アクセント・音量・バイブレーション）などの設定情報は、端末内のローカルストレージにのみ保存され、外部に送信されることはありません。</p>
+    <p>Accordario は個人情報を<strong>収集せず</strong>、アカウント登録も不要です。すべての音楽機能は端末上でオフライン動作します。ネットワーク通信は Google Play Billing（無料ユーザーを含め、起動・再開時に価格と購入状態を確認）と、セクション 4 で説明する Pro の認証・コンテンツ更新のみに限られます。</p>
+    <p>テーマ設定、アプリ言語、音名表記、左利きモード、お気に入り、選択中およびカスタムのチューニング、基準ピッチ A4（432/440/442 Hz）、チューナーのバイブレーション、メトロノーム設定（BPM・拍子・細分化・音色・アクセント・音量・バイブレーション）などの設定情報は、端末内のローカルストレージにのみ保存され、外部に送信されることはありません。</p>
     <p><strong>設定のバックアップ：</strong>設定画面から、設定とお気に入りをファイルに書き出せます。ファイルは「書き出す」をタップしたときだけ作成され、Android のファイル選択画面で選んだ場所に保存されます。アプリがファイルをどこかへ送信することはありません。「読み込む」は選択したファイルだけを読み取ります。Pro の購入情報はファイルに含まれず、Google Play から復元されます。</p>
     <p><strong>サウンド：</strong>ギターの音（録音サンプル）とメトロノームのクリック音はアプリに含まれており、端末内で再生されます。インターネットからダウンロードすることはありません。作者とライセンスはアプリ内の「オープンソースライセンス」に記載されています。</p>
 
@@ -487,12 +489,12 @@
     </div>
 
     <h2>4. アプリ内課金（Google Play Billing）</h2>
-    <p>Accordario では、1回限りの任意購入（<strong>Accordario Pro</strong>、商品 ID：<code>accordario_pro</code>）を提供しており、決済はすべて <strong>Google Play Billing</strong> を通じて処理されます。お支払い情報および請求情報は <a class="mail" href="https://policies.google.com/privacy">Google LLC のプライバシーポリシー</a>に基づき Google が直接管理します。アプリは Pro 機能を解除するために Google Play から購入確認ステータスのみを受け取ります。</p>
-    <p><strong>Pro の有効化:</strong> 購入後、アプリは Google Play が発行した購入トークンと <strong>Google Play Integrity</strong> の判定結果を、Google Firebase（Google Cloud、EU リージョン）上で動作する開発者の確認サービスに送信します。このサービスは購入が有効であることと、アプリが Google Play の正規版であることを Google に確認するだけで、その後 Pro コンテンツを返します。コンテンツは端末に暗号化して保存されます。この処理は一度だけ（またはアプリの再インストール後に再度）行われます。名前、メールアドレス、広告 ID は送信されません。セキュリティ上の理由で最大 30 日間保存される技術ログ（IP アドレスを含む場合があります）を除き、サービスはデータを保持しません。</p>
+    <p>Accordario では、1回限りの任意購入（<strong>Accordario Pro</strong>、商品 ID：<code>accordario_pro</code>）を提供しており、決済はすべて <strong>Google Play Billing</strong> を通じて処理されます。アプリの起動・再開時、Google Play Billing は無料ユーザーを含め地域別の価格と購入状態を確認します。お支払い情報および請求情報は <a class="mail" href="https://policies.google.com/privacy">Google LLC のプライバシーポリシー</a>に基づき Google が直接管理します。アプリは Pro 機能を解除するために Google Play から購入確認ステータスのみを受け取ります。</p>
+    <p><strong>Pro の有効化とコンテンツ更新：</strong>購入後、アプリは Google Play が発行した購入トークンと <strong>Google Play Integrity</strong> の判定結果を、Google Firebase（Google Cloud、EU リージョン）上で動作する開発者の確認サービスに送信します。このサービスは購入が有効であることと、アプリが Google Play の正規版であることを Google に確認するだけで、その後 Pro コンテンツを返します。コンテンツは端末に暗号化して保存されます。この通信は初回の有効化時、および必要なとき（再インストール後、新しいアプリ更新で Pro コンテンツの更新が必要な場合［古いキャッシュ時はオンラインで最大1分に1回再試行］、または端末の Android Keystore 鍵が再生成された場合）にのみ行われます。名前、メールアドレス、広告 ID は送信されません。セキュリティ上の理由で最大 30 日間保存される技術ログ（IP アドレスを含む場合があります）を除き、サービスはデータを保持しません。</p>
 
     <h2>5. その他の権限</h2>
     <ul>
-      <li><code>INTERNET</code>：Google Play Billing が Pro の購入処理・復元に使用するほか、Pro の一度きりの有効化の際にのみ、セクション 4 の確認サービスへの接続に使用します。アプリはそれ以外の通信を行いません。</li>
+      <li><code>INTERNET</code>：Google Play Billing による価格取得および Pro の購入処理・復元、ならびに Pro の有効化・コンテンツ更新のためのセクション 4 の確認サービスとの通信に使用します。アプリはそれ以外の通信を行いません。</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>：コード音・基準音・メトロノームのクリック音の再生時にローカルの音声再生とオーディオフォーカスを管理するために使用します。</li>
       <li><code>VIBRATE</code>：弦の音が合ったときの軽い触覚フィードバックおよびメトロノーム1拍目の任意のバイブレーション通知に使用します。</li>
     </ul>
@@ -522,8 +524,8 @@
     <p><strong>Accordario: 吉他和弦与调音器</strong>（以下简称 <strong>Accordario</strong>）是一款离线吉他和弦参考、调音器与节拍器应用。我们充分尊重您的隐私：本应用无需注册账号，不显示任何广告，不使用统计分析或追踪 SDK，也不会收集、出售或分享任何个人数据。</p>
 
     <h2>2. 数据收集与本地存储</h2>
-    <p>Accordario <strong>不</strong>收集任何个人信息，也无需注册账号。所有功能均可在设备上离线使用。应用自身唯一的网络连接是第 4 节所述的一次性 Pro 激活。</p>
-    <p>您的偏好设置（所选主题、应用语言、音名显示体系、左手模式、收藏、自定义调弦、A4 基准音校准 432/440/442 Hz、调音器震动以及节拍器设置如 BPM、拍号、细分、音色、重音、音量与震动）仅保存在设备本地存储中，绝不会上传到外部。</p>
+    <p>Accordario <strong>不</strong>收集任何个人信息，也无需注册账号。所有音乐功能均可在设备上离线使用。网络连接仅限于 Google Play Billing（在启动和恢复应用时查询商品价格和许可状态，免费用户亦同）以及第 4 节所述的 Pro 验证与内容更新服务。</p>
+    <p>您的偏好设置（所选主题、应用语言、音名显示体系、左手模式、收藏、所选及自定义调弦、A4 基准音校准 432/440/442 Hz、调音器震动以及节拍器设置如 BPM、拍号、细分、音色、重音、音量与震动）仅保存在设备本地存储中，绝不会上传到外部。</p>
     <p><strong>设置备份：</strong>您可以在“设置”中将设置和收藏导出为文件。文件仅在您点按“导出”时创建，并通过 Android 文件选择器保存到您选择的位置；应用不会将其发送到任何地方。“导入”只读取您选择的文件。Pro 购买不包含在文件中，可通过 Google Play 恢复。</p>
     <p><strong>声音：</strong>吉他声音（录制的采样）和节拍器音色已包含在应用内，并在您的设备上本地播放；应用不会从互联网下载它们。作者和许可证列在应用内的“开源许可”中。</p>
 
@@ -534,12 +536,12 @@
     </div>
 
     <h2>4. 应用内购买（Google Play Billing）</h2>
-    <p>Accordario 提供一次性的可选买断项目（<strong>Accordario Pro</strong>，商品 ID：<code>accordario_pro</code>），完全通过 <strong>Google Play Billing</strong> 处理。付款详情、账单信息和购买记录由 Google LLC 根据 <a class="mail" href="https://policies.google.com/privacy">Google 隐私政策</a>直接处理。本应用仅从 Google Play 获取购买验证状态以解锁 Pro 功能。</p>
-    <p><strong>Pro 激活：</strong>购买后，应用会将 Google Play 签发的购买令牌和 <strong>Google Play Integrity</strong> 判定结果发送到开发者的验证服务（托管于 Google Firebase，Google Cloud 欧盟区域）。该服务仅向 Google 核实购买有效且应用为 Google Play 正版，然后返回 Pro 内容，内容会加密保存在您的设备上。此过程只进行一次（重新安装应用后会再次进行）。不会发送姓名、电子邮件或广告标识符；除出于安全目的保留最多 30 天的技术日志（可能包含 IP 地址）外，该服务不保存任何数据。</p>
+    <p>Accordario 提供一次性的可选买断项目（<strong>Accordario Pro</strong>，商品 ID：<code>accordario_pro</code>），完全通过 <strong>Google Play Billing</strong> 处理。在启动和恢复应用时，Google Play Billing 会查询本地化价格和购买状态（包括免费用户）。付款详情、账单信息和购买记录由 Google LLC 根据 <a class="mail" href="https://policies.google.com/privacy">Google 隐私政策</a>直接处理。本应用仅从 Google Play 获取购买验证状态以解锁 Pro 功能。</p>
+    <p><strong>Pro 激活与内容更新：</strong>购买后，应用会将 Google Play 签发的购买令牌和 <strong>Google Play Integrity</strong> 判定结果发送到开发者的验证服务（托管于 Google Firebase，Google Cloud 欧盟区域）。该服务仅向 Google 核实购买有效且应用为 Google Play 正版，然后返回 Pro 内容，内容会加密保存在您的设备上。此过程在首次激活时进行，之后仅在必要时再次进行——例如重新安装应用后、应用更新需要新版 Pro 内容时（若本地缓存过期，联网时每分钟最多重试一次），或本地 Android Keystore 密钥重置时。不会发送姓名、电子邮件或广告标识符；除出于安全目的保留最多 30 天的技术日志（可能包含 IP 地址）外，该服务不保存任何数据。</p>
 
     <h2>5. 其他应用权限</h2>
     <ul>
-      <li><code>INTERNET</code>：由 Google Play Billing 用于处理或恢复 Pro 购买，并仅在一次性 Pro 激活时用于连接第 4 节所述的验证服务。应用不会进行其他网络连接。</li>
+      <li><code>INTERNET</code>：由 Google Play Billing 用于查询价格及处理或恢复 Pro 购买，并用于连接第 4 节所述的验证服务以激活或更新 Pro 内容。应用不会进行其他网络连接。</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>：用于在播放和弦、基准音或节拍器节拍声时管理本地音频输出与音频焦点。</li>
       <li><code>VIBRATE</code>：用于在检测到琴弦调准时提供轻微触觉反馈，以及用于节拍器第一拍的可选震动提示。</li>
     </ul>
@@ -569,8 +571,8 @@
     <p><strong>Accordario: Гитара и тюнер</strong> (также <strong>Accordario</strong>) — это офлайн-приложение с аккордами, тюнером и метрономом для гитары. Мы полностью уважаем вашу конфиденциальность: приложение не требует регистрации, не содержит рекламы, не использует SDK аналитики или отслеживания и не собирает, не продаёт и не передаёт персональные данные.</p>
 
     <h2>2. Сбор данных и локальное хранение</h2>
-    <p>Accordario <strong>не</strong> собирает персональные данные и не требует учётной записи. Все функции работают офлайн на вашем устройстве. Единственное сетевое соединение самого приложения — однократная активация Pro, описанная в разделе 4.</p>
-    <p>Пользовательские настройки (выбранная тема, язык приложения, система обозначения нот, режим для левшей, избранное, пользовательский строй, калибровка A4 432/440/442 Гц, вибрация тюнера и параметры метронома: BPM, размер, доли, звук, акцент, громкость и вибрация) сохраняются исключительно в локальной памяти устройства и никогда не отправляются вовне.</p>
+    <p>Accordario <strong>не</strong> собирает персональные данные и не требует учётной записи. Все музыкальные функции работают офлайн на вашем устройстве. Сетевые запросы ограничены Google Play Billing (проверка цены и статуса лицензии при запуске и возобновлении приложения, в том числе для бесплатных пользователей) и службой проверки/обновления контента Pro, описанной в разделе 4.</p>
+    <p>Пользовательские настройки (выбранная тема, язык приложения, система обозначения нот, режим для левшей, избранное, выбранный и пользовательский строй, калибровка A4 432/440/442 Гц, вибрация тюнера и параметры метронома: BPM, размер, доли, звук, акцент, громкость и вибрация) сохраняются исключительно в локальной памяти устройства и никогда не отправляются вовне.</p>
     <p><strong>Резервная копия настроек:</strong> в Настройках можно экспортировать настройки и избранное в файл. Файл создаётся только когда вы нажимаете «Экспорт» и сохраняется туда, куда вы укажете в системном окне выбора файлов Android; приложение никуда его не отправляет. «Импорт» читает только выбранный вами файл. Покупка Pro не входит в файл и восстанавливается через Google Play.</p>
     <p><strong>Звуки:</strong> звуки гитары (записанные сэмплы) и звуки метронома встроены в приложение и воспроизводятся локально на устройстве; приложение не загружает их из интернета. Авторы и лицензии указаны в приложении в разделе «Лицензии открытого ПО».</p>
 
@@ -581,12 +583,12 @@
     </div>
 
     <h2>4. Покупки в приложении (Google Play Billing)</h2>
-    <p>Accordario предлагает единственную необязательную разовую покупку (<strong>Accordario Pro</strong>, идентификатор товара <code>accordario_pro</code>), которая обрабатывается исключительно через <strong>Google Play Billing</strong>. Платёжные и расчётные данные обрабатываются напрямую компанией Google LLC в соответствии с <a class="mail" href="https://policies.google.com/privacy">Политикой конфиденциальности Google</a>. Приложение получает от Google Play только статус проверки лицензии для разблокировки функций Pro.</p>
-    <p><strong>Активация Pro:</strong> после покупки приложение отправляет токен покупки, выданный Google Play, и вердикт <strong>Google Play Integrity</strong> в службу проверки разработчика, размещённую в Google Firebase (Google Cloud, регион ЕС). Служба лишь проверяет у Google, что покупка действительна и что приложение — оригинальная версия из Google Play, после чего возвращает Pro-контент, который сохраняется на устройстве в зашифрованном виде. Это происходит один раз (или повторно после переустановки приложения). Имя, адрес электронной почты и рекламный идентификатор не передаются; служба не хранит данные, кроме технических журналов (могут содержать IP-адрес), которые хранятся до 30 дней в целях безопасности.</p>
+    <p>Accordario предлагает единственную необязательную разовую покупку (<strong>Accordario Pro</strong>, идентификатор товара <code>accordario_pro</code>), которая обрабатывается исключительно через <strong>Google Play Billing</strong>. При запуске и возобновлении приложения Google Play Billing проверяет локализованную цену и статус покупки (в том числе для бесплатных пользователей). Платёжные и расчётные данные обрабатываются напрямую компанией Google LLC в соответствии с <a class="mail" href="https://policies.google.com/privacy">Политикой конфиденциальности Google</a>. Приложение получает от Google Play только статус проверки лицензии для разблокировки функций Pro.</p>
+    <p><strong>Активация и обновление Pro:</strong> после покупки приложение отправляет токен покупки, выданный Google Play, и вердикт <strong>Google Play Integrity</strong> в службу проверки разработчика, размещённую в Google Firebase (Google Cloud, регион ЕС). Служба лишь проверяет у Google, что покупка действительна и что приложение — оригинальная версия из Google Play, после чего возвращает Pro-контент, который сохраняется на устройстве в зашифрованном виде. Этот запрос выполняется при первичной активации и повторно только при необходимости — например, после переустановки приложения, при обновлении приложения, требующем свежей версии Pro-контента (при устаревшем кэше повторная попытка выполняется не чаще раза в минуту при наличии сети), или при сбросе локального ключа Android Keystore. Имя, адрес электронной почты и рекламный идентификатор не передаются; служба не хранит данные, кроме технических журналов (могут содержать IP-адрес), которые хранятся до 30 дней в целях безопасности.</p>
 
     <h2>5. Другие разрешения</h2>
     <ul>
-      <li><code>INTERNET</code>: используется Google Play Billing для оформления или восстановления покупки Pro и, только при однократной активации Pro, для связи со службой проверки, описанной в разделе 4. Других сетевых соединений приложение не выполняет.</li>
+      <li><code>INTERNET</code>: используется Google Play Billing для получения цены, оформления и восстановления покупки Pro, а также для связи со службой проверки, описанной в разделе 4, при активации или обновлении контента Pro. Других сетевых соединений приложение не выполняет.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: используется для управления воспроизведением звука и аудиофокусом при прослушивании аккордов, эталонных нот или ударов метронома.</li>
       <li><code>VIBRATE</code>: используется для лёгкой тактильной отдачи, когда струна настроена точно, а также для опциональной вибрации на первой доле метронома.</li>
     </ul>
@@ -616,8 +618,8 @@
     <p><strong>Accordario: Gitar &amp; Tuner</strong> (juga disebut <strong>Accordario</strong>) adalah aplikasi referensi akor, tuner, dan metronom gitar yang bekerja secara offline. Privasi Anda dihormati sepenuhnya: aplikasi ini tidak memerlukan pendaftaran, tidak menampilkan iklan, tidak menggunakan SDK analitik atau pelacakan, serta tidak mengumpulkan, menjual, atau membagikan data pribadi.</p>
 
     <h2>2. Pengumpulan Data &amp; Penyimpanan Lokal</h2>
-    <p>Accordario <strong>tidak</strong> mengumpulkan informasi pribadi dan tidak memerlukan akun. Semua fitur berjalan offline di perangkat Anda. Satu-satunya koneksi jaringan yang dilakukan aplikasi adalah aktivasi Pro satu kali yang dijelaskan di bagian 4.</p>
-    <p>Preferensi seperti tema yang dipilih, bahasa aplikasi, sistem penamaan nada, mode kidal, favorit, penyeteman kustom, kalibrasi A4 (432/440/442 Hz), getaran tuner, dan pengaturan metronom (BPM, birama, subdivisi, suara, aksen, volume, serta getaran) disimpan secara eksklusif di penyimpanan lokal perangkat dan tidak pernah dikirim ke luar.</p>
+    <p>Accordario <strong>tidak</strong> mengumpulkan informasi pribadi dan tidak memerlukan akun. Semua fitur musik berjalan offline di perangkat Anda. Koneksi jaringan terbatas pada Google Play Billing (yang memeriksa harga produk dan status lisensi saat aplikasi dibuka atau dilanjutkan, termasuk bagi pengguna gratis) serta layanan verifikasi/pembaruan konten Pro yang dijelaskan di bagian 4.</p>
+    <p>Preferensi seperti tema yang dipilih, bahasa aplikasi, sistem penamaan nada, mode kidal, favorit, penyeteman pilihan dan kustom, kalibrasi A4 (432/440/442 Hz), getaran tuner, dan pengaturan metronom (BPM, birama, subdivisi, suara, aksen, volume, serta getaran) disimpan secara eksklusif di penyimpanan lokal perangkat dan tidak pernah dikirim ke luar.</p>
     <p><strong>Cadangan pengaturan:</strong> di Pengaturan Anda dapat mengekspor pengaturan dan favorit ke sebuah file. File hanya dibuat saat Anda mengetuk Ekspor dan disimpan di lokasi pilihan Anda melalui pemilih file Android; aplikasi tidak mengirimkannya ke mana pun. Impor hanya membaca file yang Anda pilih. Pembelian Pro tidak termasuk dalam file dan dipulihkan melalui Google Play.</p>
     <p><strong>Suara:</strong> suara gitar (sampel rekaman) dan suara metronom sudah disertakan di dalam aplikasi dan diputar secara lokal di perangkat Anda; aplikasi tidak mengunduhnya dari internet. Pembuat dan lisensinya tercantum di aplikasi pada bagian “Lisensi sumber terbuka”.</p>
 
@@ -628,12 +630,12 @@
     </div>
 
     <h2>4. Pembelian Dalam Aplikasi (Google Play Billing)</h2>
-    <p>Accordario menawarkan satu pembelian opsional sekali bayar (<strong>Accordario Pro</strong>, ID produk <code>accordario_pro</code>) yang diproses secara eksklusif melalui <strong>Google Play Billing</strong>. Detail pembayaran, penagihan, dan riwayat pembelian ditangani langsung oleh Google LLC sesuai <a class="mail" href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>. Aplikasi hanya menerima status verifikasi pembelian dari Google Play untuk membuka fitur Pro.</p>
-    <p><strong>Aktivasi Pro:</strong> setelah pembelian, aplikasi mengirim token pembelian yang diterbitkan Google Play dan hasil <strong>Google Play Integrity</strong> ke layanan verifikasi pengembang yang dihosting di Google Firebase (Google Cloud, wilayah UE). Layanan ini hanya memastikan ke Google bahwa pembelian valid dan aplikasi adalah versi asli dari Google Play, lalu mengirimkan konten Pro yang disimpan terenkripsi di perangkat Anda. Proses ini terjadi satu kali (atau lagi setelah aplikasi dipasang ulang). Tidak ada nama, email, atau ID iklan yang dikirim; layanan tidak menyimpan data selain log teknis (yang dapat berisi alamat IP) yang disimpan hingga 30 hari demi keamanan.</p>
+    <p>Accordario menawarkan satu pembelian opsional sekali bayar (<strong>Accordario Pro</strong>, ID produk <code>accordario_pro</code>) yang diproses secara eksklusif melalui <strong>Google Play Billing</strong>. Saat aplikasi dibuka dan dilanjutkan, Google Play Billing memeriksa harga lokal serta status pembelian (termasuk untuk pengguna gratis). Detail pembayaran, penagihan, dan riwayat pembelian ditangani langsung oleh Google LLC sesuai <a class="mail" href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>. Aplikasi hanya menerima status verifikasi pembelian dari Google Play untuk membuka fitur Pro.</p>
+    <p><strong>Aktivasi &amp; pembaruan konten Pro:</strong> setelah pembelian, aplikasi mengirim token pembelian yang diterbitkan Google Play dan hasil <strong>Google Play Integrity</strong> ke layanan verifikasi pengembang yang dihosting di Google Firebase (Google Cloud, wilayah UE). Layanan ini hanya memastikan ke Google bahwa pembelian valid dan aplikasi adalah versi asli dari Google Play, lalu mengirimkan konten Pro yang disimpan terenkripsi di perangkat Anda. Permintaan ini dilakukan saat aktivasi awal dan hanya diulang bila diperlukan — misalnya setelah pemasangan ulang, saat pembaruan aplikasi membutuhkan konten Pro terbaru (mencoba ulang maksimal sekali per menit saat online jika cache sudah usang), atau jika kunci Android Keystore lokal diatur ulang. Tidak ada nama, email, atau ID iklan yang dikirim; layanan tidak menyimpan data selain log teknis (yang dapat berisi alamat IP) yang disimpan hingga 30 hari demi keamanan.</p>
 
     <h2>5. Izin Lainnya</h2>
     <ul>
-      <li><code>INTERNET</code>: digunakan oleh Google Play Billing untuk memproses atau memulihkan pembelian Pro dan, hanya untuk aktivasi Pro satu kali, untuk menghubungi layanan verifikasi yang dijelaskan di bagian 4. Aplikasi tidak melakukan koneksi jaringan lain.</li>
+      <li><code>INTERNET</code>: digunakan oleh Google Play Billing untuk membaca harga serta memproses atau memulihkan pembelian Pro, dan untuk menghubungi layanan verifikasi yang dijelaskan di bagian 4 saat aktivasi atau pembaruan konten Pro. Aplikasi tidak melakukan koneksi jaringan lain.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: digunakan untuk mengelola pemutaran audio lokal dan fokus audio saat memainkan akor, nada referensi, atau ketukan metronom.</li>
       <li><code>VIBRATE</code>: digunakan untuk umpan balik getar halus saat senar terdeteksi sudah selaras serta getaran opsional pada ketukan pertama metronom.</li>
     </ul>
@@ -662,8 +664,8 @@
     <p><strong>Accordario: गिटार और ट्यूनर</strong> (जिसे <strong>Accordario</strong> भी कहा जाता है) एक ऑफ़लाइन गिटार कॉर्ड्स, ट्यूनर और मेट्रोनोम ऐप है। आपकी गोपनीयता का पूरा सम्मान किया जाता है: ऐप में किसी पंजीकरण की आवश्यकता नहीं है, कोई विज्ञापन नहीं दिखाया जाता, कोई एनालिटिक्स या ट्रैकिंग SDK उपयोग नहीं किया जाता, और यह आपका व्यक्तिगत डेटा न एकत्र करता है, न बेचता है और न साझा करता है।</p>
 
     <h2>2. डेटा संग्रहण और स्थानीय स्टोरेज</h2>
-    <p>Accordario कोई भी व्यक्तिगत जानकारी एकत्र <strong>नहीं</strong> करता है और इसमें कोई उपयोगकर्ता खाता नहीं होता। सभी सुविधाएँ आपके डिवाइस पर ऑफ़लाइन काम करती हैं। ऐप द्वारा किया जाने वाला एकमात्र नेटवर्क अनुरोध अनुभाग 4 में वर्णित एक बार की Pro सक्रियण प्रक्रिया है।</p>
-    <p>आपकी प्राथमिकताएँ — जैसे चुनी गई थीम, ऐप की भाषा, सुरों के नाम की प्रणाली, बायाँ हाथ मोड, पसंदीदा कॉर्ड्स, कस्टम ट्यूनिंग, A4 कैलिब्रेशन (432/440/442 Hz), ट्यूनर वाइब्रेशन और मेट्रोनोम सेटिंग्स (BPM, ताल, उपविभाजन, ध्वनि, एक्सेंट, वॉल्यूम और वाइब्रेशन) — केवल आपके डिवाइस के स्थानीय स्टोरेज में सहेजी जाती हैं, कभी बाहर नहीं भेजी जातीं, और ऐप अनइंस्टॉल करने पर हट जाती हैं।</p>
+    <p>Accordario कोई भी व्यक्तिगत जानकारी एकत्र <strong>नहीं</strong> करता है और इसमें कोई उपयोगकर्ता खाता नहीं होता। सभी संगीत सुविधाएँ आपके डिवाइस पर ऑफ़लाइन काम करती हैं। नेटवर्क कनेक्शन केवल Google Play Billing (जो ऐप खुलने और फिर से शुरू होने पर मूल्य व लाइसेंस स्थिति की जाँच करता है, निःशुल्क उपयोगकर्ताओं के लिए भी) और अनुभाग 4 में वर्णित Pro सत्यापन/सामग्री अपडेट सेवा तक सीमित हैं।</p>
+    <p>आपकी प्राथमिकताएँ — जैसे चुनी गई थीम, ऐप की भाषा, सुरों के नाम की प्रणाली, बायाँ हाथ मोड, पसंदीदा कॉर्ड्स, चुनी गई व कस्टम ट्यूनिंग, A4 कैलिब्रेशन (432/440/442 Hz), ट्यूनर वाइब्रेशन और मेट्रोनोम सेटिंग्स (BPM, ताल, उपविभाजन, ध्वनि, एक्सेंट, वॉल्यूम और वाइब्रेशन) — केवल आपके डिवाइस के स्थानीय स्टोरेज में सहेजी जाती हैं, कभी बाहर नहीं भेजी जातीं, और ऐप अनइंस्टॉल करने पर हट जाती हैं।</p>
     <p><strong>सेटिंग्स बैकअप:</strong> सेटिंग्स में आप अपनी सेटिंग्स और पसंदीदा को एक फ़ाइल में निर्यात कर सकते हैं। फ़ाइल केवल तभी बनाई जाती है जब आप निर्यात पर टैप करते हैं और Android फ़ाइल पिकर के माध्यम से आपके चुने हुए स्थान पर सहेजी जाती है; ऐप इसे कहीं नहीं भेजता। आयात केवल आपकी चुनी हुई फ़ाइल को पढ़ता है। Pro खरीदारी फ़ाइल में शामिल नहीं होती और Google Play के माध्यम से पुनर्स्थापित की जाती है।</p>
     <p><strong>ध्वनियाँ:</strong> गिटार की ध्वनियाँ (रिकॉर्ड किए गए सैम्पल) और मेट्रोनोम की ध्वनियाँ ऐप के भीतर ही शामिल हैं और आपके डिवाइस पर स्थानीय रूप से बजाई जाती हैं; ऐप इन्हें इंटरनेट से डाउनलोड नहीं करता। इनके लेखक और लाइसेंस ऐप में “ओपन सोर्स लाइसेंस” के अंतर्गत दिए गए हैं।</p>
 
@@ -674,12 +676,12 @@
     </div>
 
     <h2>4. इन-ऐप खरीदारी (Google Play Billing)</h2>
-    <p>Accordario एक बार की वैकल्पिक खरीदारी (<strong>Accordario Pro</strong>, उत्पाद आईडी <code>accordario_pro</code>) प्रदान करता है, जिसे पूरी तरह <strong>Google Play Billing</strong> द्वारा संसाधित किया जाता है। भुगतान विवरण, बिलिंग जानकारी और खरीदारी इतिहास सीधे Google LLC द्वारा <a class="mail" href="https://policies.google.com/privacy">Google की गोपनीयता नीति</a> के अनुसार प्रबंधित किए जाते हैं। Pro सुविधाएँ अनलॉक करने के लिए ऐप को Google Play से केवल खरीदारी सत्यापन स्थिति प्राप्त होती है।</p>
-    <p><strong>Pro सक्रियण:</strong> खरीदारी के बाद, ऐप Google Play द्वारा जारी खरीदारी टोकन और <strong>Google Play Integrity</strong> सत्यापन परिणाम को डेवलपर की सत्यापन सेवा पर भेजता है, जो Google Firebase (Google Cloud, EU क्षेत्र) पर होस्ट की गई है। यह सेवा Google के साथ केवल इतना जाँचती है कि खरीदारी मान्य है और ऐप Google Play का असली संस्करण है, फिर Pro सामग्री वापस भेजती है जिसे आपके डिवाइस पर एन्क्रिप्ट करके सहेजा जाता है। यह प्रक्रिया एक बार होती है (या ऐप को दोबारा इंस्टॉल करने पर)। कोई नाम, ईमेल पता या विज्ञापन आईडी नहीं भेजी जाती; सुरक्षा कारणों से अधिकतम 30 दिनों तक रखे जाने वाले तकनीकी लॉग (जिनमें IP पता शामिल हो सकता है) के अलावा यह सेवा कोई डेटा नहीं रखती।</p>
+    <p>Accordario एक बार की वैकल्पिक खरीदारी (<strong>Accordario Pro</strong>, उत्पाद आईडी <code>accordario_pro</code>) प्रदान करता है, जिसे पूरी तरह <strong>Google Play Billing</strong> द्वारा संसाधित किया जाता है। ऐप खुलने और फिर से शुरू होने पर Google Play Billing स्थानीय मूल्य और खरीदारी स्थिति की जाँच करता है (निःशुल्क उपयोगकर्ताओं के लिए भी)। भुगतान विवरण, बिलिंग जानकारी और खरीदारी इतिहास सीधे Google LLC द्वारा <a class="mail" href="https://policies.google.com/privacy">Google की गोपनीयता नीति</a> के अनुसार प्रबंधित किए जाते हैं। Pro सुविधाएँ अनलॉक करने के लिए ऐप को Google Play से केवल खरीदारी सत्यापन स्थिति प्राप्त होती है।</p>
+    <p><strong>Pro सक्रियण और सामग्री अपडेट:</strong> खरीदारी के बाद, ऐप Google Play द्वारा जारी खरीदारी टोकन और <strong>Google Play Integrity</strong> सत्यापन परिणाम को डेवलपर की सत्यापन सेवा पर भेजता है, जो Google Firebase (Google Cloud, EU क्षेत्र) पर होस्ट की गई है। यह सेवा Google के साथ केवल इतना जाँचती है कि खरीदारी मान्य है और ऐप Google Play का असली संस्करण है, फिर Pro सामग्री वापस भेजती है जिसे आपके डिवाइस पर एन्क्रिप्ट करके सहेजा जाता है। यह अनुरोध प्रारंभिक सक्रियण पर और केवल आवश्यकता होने पर दोबारा होता है — जैसे ऐप को दोबारा इंस्टॉल करने पर, जब किसी ऐप अपडेट को नई Pro सामग्री चाहिए हो (पुराना कैश होने पर ऑनलाइन रहते हुए प्रति मिनट अधिकतम एक पुनः प्रयास), या स्थानीय Android Keystore कुंजी रीसेट होने पर। कोई नाम, ईमेल पता या विज्ञापन आईडी नहीं भेजी जाती; सुरक्षा कारणों से अधिकतम 30 दिनों तक रखे जाने वाले तकनीकी लॉग (जिनमें IP पता शामिल हो सकता है) के अलावा यह सेवा कोई डेटा नहीं रखती।</p>
 
     <h2>5. अन्य ऐप अनुमतियाँ</h2>
     <ul>
-      <li><code>INTERNET</code>: Google Play Billing द्वारा Pro खरीदारी संसाधित या पुनर्स्थापित करने के लिए और केवल एक बार के Pro सक्रियण हेतु अनुभाग 4 में वर्णित सत्यापन सेवा से संपर्क करने के लिए उपयोग की जाती है। ऐप कोई अन्य नेटवर्क कनेक्शन नहीं बनाता।</li>
+      <li><code>INTERNET</code>: Google Play Billing द्वारा मूल्य जाँचने व Pro खरीदारी संसाधित या पुनर्स्थापित करने के लिए, और Pro सक्रियण या सामग्री अपडेट हेतु अनुभाग 4 में वर्णित सत्यापन सेवा से संपर्क करने के लिए उपयोग की जाती है। ऐप कोई अन्य नेटवर्क कनेक्शन नहीं बनाता।</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: कॉर्ड्स, संदर्भ सुर या मेट्रोनोम क्लिक बजाते समय स्थानीय ऑडियो प्लेबैक और ऑडियो फ़ोकस प्रबंधित करने के लिए उपयोग की जाती है।</li>
       <li><code>VIBRATE</code>: तार के सही ट्यून होने पर हल्के हैप्टिक फ़ीडबैक और मेट्रोनोम की पहली बीट पर वैकल्पिक वाइब्रेशन के लिए उपयोग की जाती है।</li>
     </ul>
@@ -758,7 +760,7 @@
 
   function normalizeLang(raw) {
     if (!raw) return null;
-    const code = String(raw).trim().toLowerCase().replace('_', '-');
+    const code = String(raw).trim().toLowerCase().replace(/_/g, '-');
     if (code === 'all') return 'all';
     const base = code.split('-')[0];
     if (base === 'in') return 'id';
@@ -793,7 +795,8 @@
     nav.querySelectorAll('[data-lang]').forEach(el => {
       const active = el.getAttribute('data-lang') === target;
       el.classList.toggle('is-active', active);
-      el.setAttribute('aria-current', active ? 'true' : 'false');
+      if (active) el.setAttribute('aria-current', 'true');
+      else el.removeAttribute('aria-current');
     });
     const appName = APP_NAMES[target] || APP_NAMES.en;
     if (appNameEl) {
@@ -809,9 +812,16 @@
     document.documentElement.lang = showAll ? 'en' : target;
     if (updateHash) {
       try {
-        history.replaceState(null, '', '#' + target);
+        const url = new URL(window.location.href);
+        url.searchParams.delete('lang');
+        url.hash = showAll ? '#all' : '#' + target;
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
       } catch (e) {
-        window.location.hash = target;
+        try {
+          history.replaceState(null, '', window.location.pathname + (showAll ? '#all' : '#' + target));
+        } catch (e2) {
+          window.location.hash = showAll ? 'all' : target;
+        }
       }
     }
   }
