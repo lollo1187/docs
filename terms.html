@@ -12,6 +12,7 @@
     --fg: #f3f4f6;
     --muted: #9aa0ad;
     --accent: #ff9f43;
+    --accent-txt: #ff9f43;
     --accent-ink: #1b1004;
     --accent-soft: #2b2116;
   }
@@ -23,6 +24,7 @@
       --fg: #141418;
       --muted: #585966;
       --accent: #ff9f43;
+      --accent-txt: #9e4300;
       --accent-ink: #1b1004;
       --accent-soft: #fff2e3;
     }
@@ -55,7 +57,7 @@
   .pick {
     width: 24px;
     height: 24px;
-    color: var(--accent);
+    color: var(--accent-txt);
     flex-shrink: 0;
   }
   h1 {
@@ -104,7 +106,7 @@
     font-weight: 700;
     letter-spacing: .04em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--accent-txt);
     margin-bottom: 6px;
   }
   h2 {
@@ -128,7 +130,7 @@
     margin-bottom: 6px;
   }
   a.mail {
-    color: var(--accent);
+    color: var(--accent-txt);
     font-weight: 700;
     text-decoration: none;
   }
@@ -169,7 +171,7 @@
   </div>
 
   <h1 id="pageTitle">Terms of Service</h1>
-  <p class="meta">App: <strong id="appNameMeta">Accordario: Guitar &amp; Tuner</strong> (<code>it.accordario.app</code>) &middot; Developer: <strong>Lorenzo Zanini</strong> &middot; Last updated: 2026-12-20</p>
+  <p class="meta">App: <strong id="appNameMeta">Accordario: Guitar &amp; Tuner</strong> (<code>it.accordario.app</code>) &middot; Developer: <strong>Lorenzo Zanini</strong> &middot; Last updated: 2026-12-22</p>
 
   <nav class="lang-nav" id="langNav" aria-label="Language">
     <a href="#en" data-lang="en">English</a>
@@ -197,7 +199,7 @@
 
     <h2>3. Free Features &amp; Pro One-Time Purchase</h2>
     <p>The app includes free core features and an optional one-time in-app upgrade, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), billed exclusively through <strong>Google Play Billing</strong>. No subscription or recurring charge is required.</p>
-    <div class="note"><strong>One-time activation &amp; offline use:</strong> unlocking Pro requires an Internet connection once so the app can verify your Google Play purchase and Play Integrity check and download the encrypted Pro content. After activation, Pro features work offline and can be restored on compatible devices signed in with the same Google account.</div>
+    <div class="note"><strong>Activation, updates &amp; offline use:</strong> unlocking Pro requires an Internet connection to verify your Google Play purchase and Play Integrity check and download the encrypted Pro content (and again upon reinstall, Keystore reset, or Pro content updates). After activation, Pro features work offline and can be restored on compatible devices signed in with the same Google account.</div>
 
     <h2>4. Pricing, Refunds &amp; EU Right of Withdrawal</h2>
     <p>Prices and applicable taxes are displayed directly in Google Play before purchase. Payments and refund requests are handled by Google Play according to the <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play Refund Policy</a>.</p>
@@ -207,7 +209,7 @@
     <p>The app's source code, visual design, diagrams, tunings, and musical datasets are the intellectual property of Lorenzo Zanini. Any open-source libraries, audio samples, or fonts included in the app remain subject to their respective licenses, listed inside the app's Settings under “Open source licenses”.</p>
 
     <h2>6. Privacy</h2>
-    <p>No user account, ads, or analytics tracking are used. For full details on how local data, permissions, and the one-time Pro verification work, please read our <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#en">Privacy Policy</a>.</p>
+    <p>No user account, ads, or analytics tracking are used. For full details on how local data, permissions, Google Play Billing checks, and Pro verification work, please read our <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#en">Privacy Policy</a>.</p>
 
     <h2>7. Disclaimer &amp; Limitation of Liability</h2>
     <p>The app is provided “as is” as a musical practice and reference tool. While every effort is made to ensure accuracy and reliability, uninterrupted operation on every Android device or OS version cannot be guaranteed. To the maximum extent permitted by applicable law, the developer is not liable for indirect or consequential damages arising from use of the app.</p>
@@ -230,7 +232,7 @@
 
     <h2>3. Funzioni gratuite e acquisto unico Pro</h2>
     <p>L'app offre funzioni base gratuite e un aggiornamento opzionale una tantum, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), gestito esclusivamente tramite <strong>Google Play Billing</strong>. Non è previsto alcun abbonamento né rinnovo automatico.</p>
-    <div class="note"><strong>Attivazione una tantum e uso offline:</strong> lo sblocco Pro richiede una connessione Internet la prima volta per verificare l'acquisto con Google Play e Play Integrity e scaricare i contenuti Pro cifrati. Dopo l'attivazione il Pro funziona anche offline e può essere ripristinato sui dispositivi associati allo stesso account Google.</div>
+    <div class="note"><strong>Attivazione, aggiornamenti e uso offline:</strong> lo sblocco Pro richiede una connessione Internet per verificare l'acquisto con Google Play e Play Integrity e scaricare i contenuti Pro cifrati (e nuovamente in caso di reinstallazione, rigenerazione della chiave Keystore o aggiornamento dei contenuti Pro). Dopo l'attivazione il Pro funziona anche offline e può essere ripristinato sui dispositivi associati allo stesso account Google.</div>
 
     <h2>4. Prezzi, rimborsi e diritto di recesso UE</h2>
     <p>Prezzi e imposte applicabili sono mostrati direttamente su Google Play prima della conferma. Pagamenti e rimborsi sono gestiti da Google Play secondo le <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Norme sui rimborsi di Google Play</a>.</p>
@@ -240,7 +242,7 @@
     <p>Codice, interfaccia grafica, diagrammi, accordature e contenuti musicali dell'app sono di proprietà di Lorenzo Zanini. Eventuali librerie open source, campioni audio o font inclusi restano soggetti alle rispettive licenze, consultabili nelle Impostazioni dell'app alla voce «Licenze open source».</p>
 
     <h2>6. Privacy</h2>
-    <p>L'app non prevede account utente, pubblicità né tracciamento. Per tutti i dettagli su dati locali, permessi e verifica una tantum del Pro consulta la nostra <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#it">Privacy Policy</a>.</p>
+    <p>L'app non prevede account utente, pubblicità né tracciamento. Per tutti i dettagli su dati locali, permessi, verifiche Google Play Billing e verifica Pro consulta la nostra <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#it">Privacy Policy</a>.</p>
 
     <h2>7. Esclusione di garanzie e limitazione di responsabilità</h2>
     <p>L'app è fornita «così com'è» come strumento di supporto musicale. Pur curandone accuratezza e stabilità, non è possibile garantire la piena compatibilità ininterrotta con ogni dispositivo o versione di Android. Nei limiti massimi consentiti dalla legge applicabile, lo sviluppatore non risponde di danni indiretti o consequenziali derivanti dall'uso dell'app.</p>
@@ -263,7 +265,7 @@
 
     <h2>3. Funciones gratuitas y compra única Pro</h2>
     <p>La app incluye funciones básicas gratuitas y una mejora opcional de pago único, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), procesada exclusivamente mediante <strong>Google Play Billing</strong>. No existen suscripciones ni cobros recurrentes.</p>
-    <div class="note"><strong>Activación única y uso sin conexión:</strong> desbloquear Pro requiere conexión a Internet una sola vez para verificar la compra con Google Play y Play Integrity y descargar el contenido Pro cifrado. Después funciona sin conexión y puede restaurarse en dispositivos con la misma cuenta de Google.</div>
+    <div class="note"><strong>Activación, actualizaciones y uso sin conexión:</strong> desbloquear Pro requiere conexión a Internet para verificar la compra con Google Play y Play Integrity y descargar el contenido Pro cifrado (y nuevamente al reinstalar, restablecer el Keystore o actualizar los contenidos Pro). Después funciona sin conexión y puede restaurarse en dispositivos con la misma cuenta de Google.</div>
 
     <h2>4. Precios, reembolsos y derecho de desistimiento en la UE</h2>
     <p>Los precios e impuestos se muestran en Google Play antes de comprar. Los pagos y reembolsos los gestiona Google Play conforme a la <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Política de reembolsos de Google Play</a>.</p>
@@ -273,7 +275,7 @@
     <p>El código, el diseño, los diagramas, las afinaciones y los datos musicales son propiedad de Lorenzo Zanini. Las bibliotecas, muestras de audio o fuentes de código abierto incluidas se rigen por sus licencias respectivas, disponibles en los Ajustes de la app.</p>
 
     <h2>6. Privacidad</h2>
-    <p>La app no usa cuentas, anuncios ni seguimiento. Consulta todos los detalles en nuestra <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#es">Política de Privacidad</a>.</p>
+    <p>La app no usa cuentas, anuncios ni seguimiento. Para todos los detalles sobre datos locales, permisos, comprobaciones de Google Play Billing y verificación Pro, consulta nuestra <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#es">Política de Privacidad</a>.</p>
 
     <h2>7. Exención de garantías y limitación de responsabilidad</h2>
     <p>La app se ofrece «tal cual» como herramienta musical de referencia. En la medida máxima permitida por la ley, el desarrollador no asume responsabilidad por daños indirectos o consecuentes derivados de su uso.</p>
@@ -296,7 +298,7 @@
 
     <h2>3. Fonctions gratuites et achat unique Pro</h2>
     <p>L'application propose des fonctions de base gratuites et un achat intégré unique facultatif, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), géré exclusivement par <strong>Google Play Billing</strong>. Aucun abonnement ni prélèvement récurrent n'est appliqué.</p>
-    <div class="note"><strong>Activation unique et mode hors ligne :</strong> l'activation Pro nécessite une connexion Internet une seule fois afin de vérifier l'achat via Google Play et Play Integrity et de télécharger le contenu Pro chiffré. Ensuite, l'application fonctionne hors ligne et l'achat peut être restauré sur les appareils liés au même compte Google.</div>
+    <div class="note"><strong>Activation, mises à jour et mode hors ligne :</strong> l'activation Pro nécessite une connexion Internet afin de vérifier l'achat via Google Play et Play Integrity et de télécharger le contenu Pro chiffré (et de nouveau en cas de réinstallation, réinitialisation du Keystore ou mise à jour du contenu Pro). Ensuite, l'application fonctionne hors ligne et l'achat peut être restauré sur les appareils liés au même compte Google.</div>
 
     <h2>4. Prix, remboursements et droit de rétractation UE</h2>
     <p>Les prix et taxes sont affichés sur Google Play avant l'achat. Les paiements et remboursements sont gérés par Google Play selon la <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Politique de remboursement Google Play</a>.</p>
@@ -306,7 +308,7 @@
     <p>Le code, l'interface, les diagrammes, les accordages et les données musicales appartiennent à Lorenzo Zanini. Les bibliothèques, échantillons audio ou polices open source restent soumis à leurs licences respectives, indiquées dans les Paramètres de l'application.</p>
 
     <h2>6. Confidentialité</h2>
-    <p>Aucun compte, aucune publicité et aucun suivi ne sont utilisés. Pour en savoir plus, consultez notre <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#fr">Politique de confidentialité</a>.</p>
+    <p>Aucun compte, aucune publicité et aucun suivi ne sont utilisés. Pour plus de détails sur les données locales, les autorisations, les vérifications Google Play Billing et la vérification Pro, consultez notre <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#fr">Politique de confidentialité</a>.</p>
 
     <h2>7. Absence de garantie et limitation de responsabilité</h2>
     <p>L'application est fournie « en l'état » en tant qu'outil musical. Dans toute la mesure permise par la loi applicable, le développeur ne saurait être tenu responsable des dommages indirects ou consécutifs liés à son utilisation.</p>
@@ -329,7 +331,7 @@
 
     <h2>3. Recursos gratuitos e compra única Pro</h2>
     <p>O app oferece recursos básicos gratuitos e um upgrade opcional de pagamento único, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), processado exclusivamente pelo <strong>Google Play Billing</strong>. Não há assinatura nem cobranças recorrentes.</p>
-    <div class="note"><strong>Ativação única e uso offline:</strong> desbloquear o Pro requer conexão à Internet uma única vez para validar a compra com o Google Play e Play Integrity e baixar os dados Pro criptografados. Depois disso funciona offline e pode ser restaurado em dispositivos com a mesma conta Google.</div>
+    <div class="note"><strong>Ativação, atualizações e uso offline:</strong> desbloquear o Pro requer conexão à Internet para validar a compra com o Google Play e Play Integrity e baixar os dados Pro criptografados (e novamente ao reinstalar, redefinir o Keystore ou atualizar o conteúdo Pro). Depois disso funciona offline e pode ser restaurado em dispositivos com a mesma conta Google.</div>
 
     <h2>4. Preços, reembolsos e direitos do consumidor</h2>
     <p>Os preços e tributos são exibidos no Google Play antes da compra. Pagamentos e reembolsos seguem a <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Política de reembolsos do Google Play</a>.</p>
@@ -339,7 +341,7 @@
     <p>O código, design, diagramas, afinações e dados musicais pertencem a Lorenzo Zanini. Bibliotecas, amostras de áudio ou fontes de código aberto incluídas permanecem sob suas respectivas licenças, listadas nas Configurações do app.</p>
 
     <h2>6. Privacidade</h2>
-    <p>Sem contas, sem anúncios e sem rastreamento. Consulte todos os detalhes em nossa <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#pt">Política de Privacidade</a>.</p>
+    <p>Sem contas, sem anúncios e sem rastreamento. Para detalhes sobre dados locais, permissões, verificações do Google Play Billing e verificação Pro, consulte nossa <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#pt">Política de Privacidade</a>.</p>
 
     <h2>7. Isenção de garantias e limitação de responsabilidade</h2>
     <p>O app é fornecido “como está” para estudo e referência musical. Na máxima extensão permitida pela lei aplicável, o desenvolvedor não se responsabiliza por danos indiretos ou consequentes decorrentes do uso do app.</p>
@@ -362,7 +364,7 @@
 
     <h2>3. Kostenlose Funktionen und einmaliger Pro-Kauf</h2>
     <p>Die App bietet kostenlose Grundfunktionen sowie ein optionales einmaliges Upgrade, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), das ausschließlich über <strong>Google Play Billing</strong> abgerechnet wird. Es gibt kein Abonnement und keine wiederkehrenden Kosten.</p>
-    <div class="note"><strong>Einmalige Aktivierung &amp; Offline-Nutzung:</strong> Für die erste Pro-Aktivierung ist einmalig eine Internetverbindung erforderlich, um den Kauf über Google Play und Play Integrity zu prüfen und die verschlüsselten Pro-Daten herunterzuladen. Danach funktioniert Pro offline und kann auf Geräten mit demselben Google-Konto wiederhergestellt werden.</div>
+    <div class="note"><strong>Aktivierung, Aktualisierungen &amp; Offline-Nutzung:</strong> Für die Pro-Aktivierung ist eine Internetverbindung erforderlich, um den Kauf über Google Play und Play Integrity zu prüfen und die verschlüsselten Pro-Daten herunterzuladen (sowie erneut bei Neuinstallation, Keystore-Zurücksetzung oder Pro-Inhaltsupdates). Danach funktioniert Pro offline und kann auf Geräten mit demselben Google-Konto wiederhergestellt werden.</div>
 
     <h2>4. Preise, Erstattungen und EU-Widerrufsrecht</h2>
     <p>Preise und Steuern werden vor dem Kauf direkt in Google Play angezeigt. Zahlungen und Erstattungen erfolgen über Google Play gemäß den <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Erstattungsrichtlinien von Google Play</a>.</p>
@@ -372,7 +374,7 @@
     <p>Quellcode, Design, Diagramme, Stimmungen und Musikdaten sind geistiges Eigentum von Lorenzo Zanini. Enthaltene Open-Source-Bibliotheken, Audio-Samples oder Schriftarten unterliegen ihren jeweiligen Lizenzen, die in den App-Einstellungen aufgeführt sind.</p>
 
     <h2>6. Datenschutz</h2>
-    <p>Die App nutzt weder Konten noch Werbung oder Tracking. Alle Einzelheiten findest du in unserer <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#de">Datenschutzerklärung</a>.</p>
+    <p>Die App nutzt weder Konten noch Werbung oder Tracking. Alle Einzelheiten zu lokalen Daten, Berechtigungen, Google Play Billing-Prüfungen und Pro-Verifizierung findest du in unserer <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#de">Datenschutzerklärung</a>.</p>
 
     <h2>7. Gewährleistung und Haftungsbeschränkung</h2>
     <p>Die App wird „wie besehen“ als musikalisches Hilfsmittel bereitgestellt. Soweit gesetzlich zulässig, haftet der Entwickler nicht für indirekte Schäden oder Folgeschäden aus der Nutzung der App; zwingende gesetzliche Haftungsregeln bleiben unberührt.</p>
@@ -395,16 +397,17 @@
 
     <h2>3. 無料機能と買い切り Pro アップグレード</h2>
     <p>本アプリには無料の基本機能と、任意の買い切りアップグレード <strong>Accordario Pro</strong> (<code>accordario_pro</code>) が含まれます。決済はすべて <strong>Google Play Billing</strong> を通じて行われ、サブスクリプションや自動更新はありません。</p>
-    <div class="note"><strong>初回有効化とオフライン利用：</strong>Pro の初回有効化時のみ、Google Play 購入情報および Play Integrity の検証と暗号化 Pro データの取得のためにインターネット接続が必要です。有効化後はオフラインで動作し、同じ Google アカウントの対応端末で復元できます。</div>
+    <div class="note"><strong>有効化・更新とオフライン利用：</strong>Pro の有効化には Google Play 購入情報および Play Integrity の検証と暗号化 Pro データの取得のためインターネット接続が必要です（再インストール、Keystore リセット、Pro コンテンツ更新時も同様）。有効化後はオフラインで動作し、同じ Google アカウントの対応端末で復元できます。</div>
 
-    <h2>4. 価格・返金・法定権利</h2>
-    <p>価格および税金は購入前に Google Play 上に表示されます。決済および返金は <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play の払い戻しポリシー</a> に従って処理されます。本規約は適用法令に基づく消費者の強行規定上の権利を制限するものではありません。</p>
+    <h2>4. 価格・返金・EU/EEA 撤回権</h2>
+    <p>価格および税金は購入前に Google Play 上に表示されます。決済および返金は <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play の払い戻しポリシー</a> に従って処理されます。</p>
+    <p>EU/EEA の消費者向け案内：デジタル Pro コンテンツの即時ロック解除・ダウンロードを開始することにより、Google Play の購入画面の案内に従い直ちに提供が開始されることに同意したものとみなされます。本規約は適用法令に基づく消費者の強行規定上の権利を制限するものではありません。</p>
 
     <h2>5. 知的財産権とオープンソースライセンス</h2>
     <p>本アプリのコード、デザイン、図表、チューニングおよび音楽データの知的財産権は Lorenzo Zanini に帰属します。含まれるオープンソースライブラリ、音源サンプル、フォント等はアプリ内設定に記載の各ライセンスに従います。</p>
 
     <h2>6. プライバシー</h2>
-    <p>アカウント登録、広告、追跡は一切ありません。詳細は <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#ja">プライバシーポリシー</a> をご確認ください。</p>
+    <p>アカウント登録、広告、追跡は一切ありません。ローカルデータ、権限、Google Play Billing の確認および Pro 検証の詳細は <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#ja">プライバシーポリシー</a> をご確認ください。</p>
 
     <h2>7. 免責事項および責任の制限</h2>
     <p>本アプリは音楽練習・参照ツールとして「現状有姿」で提供されます。適用法令で許容される最大限の範囲において、開発者は本アプリの利用に起因する間接損害または結果的損害について責任を負いません。</p>
@@ -427,16 +430,17 @@
 
     <h2>3. 免费功能与一次性 Pro 购买</h2>
     <p>本应用提供免费基础功能及可选的一次性应用内升级 <strong>Accordario Pro</strong> (<code>accordario_pro</code>)，完全通过 <strong>Google Play Billing</strong> 处理。无任何订阅或自动续费。</p>
-    <div class="note"><strong>一次性激活与离线使用：</strong>首次解锁 Pro 需要联网一次，以通过 Google Play 与 Play Integrity 验证并下载加密的 Pro 内容。激活后即可离线使用，并可在登录同一 Google 账号的兼容设备上恢复购买。</div>
+    <div class="note"><strong>激活、更新与离线使用：</strong>解锁 Pro 需要联网以通过 Google Play 与 Play Integrity 验证并下载加密的 Pro 内容（重新安装、重置 Keystore 或更新 Pro 内容时亦然）。激活后即可离线使用，并可在登录同一 Google 账号的兼容设备上恢复购买。</div>
 
-    <h2>4. 价格、退款与消费者权益</h2>
-    <p>价格及适用税费在购买前直接显示于 Google Play。付款与退款由 Google Play 依据 <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play 退款政策</a> 处理。本条款不影响您在适用法律下享有的强制性消费者权利。</p>
+    <h2>4. 价格、退款与欧盟/欧洲经济区撤回权</h2>
+    <p>价格及适用税费在购买前直接显示于 Google Play。付款与退款由 Google Play 依据 <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play 退款政策</a> 处理。</p>
+    <p>面向欧盟/欧洲经济区（EU/EEA）消费者：当您启动 Pro 数字内容的即时解锁和下载时，即表示您确认按照 Google Play 结账提示立即开始提供该数字内容。本条款不影响您在适用法律下享有的强制性消费者权利。</p>
 
     <h2>5. 知识产权与开源许可</h2>
     <p>本应用的代码、界面设计、指法图、调弦及音乐数据均归 Lorenzo Zanini 所有。内置的开源库、音频采样或字体均遵循其各自许可协议（可在应用“设置”中查看）。</p>
 
     <h2>6. 隐私</h2>
-    <p>本应用无需账号、无广告且无追踪。详情请参阅我们的 <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#zh">隐私政策</a>。</p>
+    <p>本应用无需账号、无广告且无追踪。有关本地数据、权限、Google Play Billing 检查及 Pro 验证的详情，请参阅我们的 <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#zh">隐私政策</a>。</p>
 
     <h2>7. 免责声明与责任限制</h2>
     <p>本应用作为音乐练习与参考工具按“现状”提供。在适用法律允许的最大范围内，开发者不对因使用本应用而产生的任何间接或附带损失承担责任。</p>
@@ -459,16 +463,17 @@
 
     <h2>3. Бесплатные функции и разовая покупка Pro</h2>
     <p>Приложение включает бесплатные базовые функции и необязательную разовую покупку <strong>Accordario Pro</strong> (<code>accordario_pro</code>), обрабатываемую исключительно через <strong>Google Play Billing</strong>. Подписки и регулярные списания отсутствуют.</p>
-    <div class="note"><strong>Разовая активация и работа офлайн:</strong> для первичной активации Pro требуется однократное подключение к интернету для проверки покупки через Google Play и Play Integrity и загрузки зашифрованных данных Pro. После этого функции Pro работают офлайн и могут быть восстановлены на устройствах с тем же аккаунтом Google.</div>
+    <div class="note"><strong>Активация, обновления и работа офлайн:</strong> для активации Pro требуется подключение к интернету для проверки покупки через Google Play и Play Integrity и загрузки зашифрованных данных Pro (а также повторно при переустановке, сбросе Keystore или обновлении контента Pro). После этого функции Pro работают офлайн и могут быть восстановлены на устройствах с тем же аккаунтом Google.</div>
 
-    <h2>4. Цены, возвраты и права потребителей</h2>
-    <p>Цены и налоги отображаются в Google Play до покупки. Платежи и возвраты обрабатываются Google Play в соответствии с <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Правилами возврата средств Google Play</a>. Настоящие Условия не ограничивают ваши обязательные законные права потребителя.</p>
+    <h2>4. Цены, возвраты и право на отказ в ЕС/ЕЭЗ</h2>
+    <p>Цены и налоги отображаются в Google Play до покупки. Платежи и возвраты обрабатываются Google Play в соответствии с <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Правилами возврата средств Google Play</a>.</p>
+    <p>Для потребителей в ЕС/ЕЭЗ (EU/EEA): запуская немедленную разблокировку и загрузку цифрового контента Pro, вы подтверждаете начало его немедленного предоставления согласно уведомлению при оплате в Google Play. Настоящие Условия не ограничивают ваши обязательные законные права потребителя.</p>
 
     <h2>5. Интеллектуальная собственность и открытые лицензии</h2>
     <p>Исходный код, дизайн, схемы, строи и музыкальные данные принадлежат Lorenzo Zanini. Включённые библиотеки, аудиосэмплы и шрифты с открытым исходным кодом регулируются их собственными лицензиями, указанными в настройках приложения.</p>
 
     <h2>6. Конфиденциальность</h2>
-    <p>Приложение не использует учётные записи, рекламу или трекинг. Подробности см. в нашей <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#ru">Политике конфиденциальности</a>.</p>
+    <p>Приложение не использует учётные записи, рекламу или трекинг. Подробности о локальных данных, разрешениях, проверках Google Play Billing и проверке Pro см. в нашей <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#ru">Политике конфиденциальности</a>.</p>
 
     <h2>7. Отказ от гарантий и ограничение ответственности</h2>
     <p>Приложение предоставляется «как есть» в качестве музыкального инструмента. В максимально допустимой законом степени разработчик не несёт ответственности за косвенные или побочные убытки, возникшие в результате использования приложения.</p>
@@ -491,16 +496,17 @@
 
     <h2>3. Fitur Gratis dan Pembelian Satu Kali Pro</h2>
     <p>Aplikasi ini menyediakan fitur dasar gratis dan peningkatan opsional satu kali bayar, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), yang diproses sepenuhnya melalui <strong>Google Play Billing</strong>. Tidak ada langganan atau biaya berulang.</p>
-    <div class="note"><strong>Aktivasi satu kali &amp; penggunaan offline:</strong> membuka Pro memerlukan koneksi internet satu kali untuk memverifikasi pembelian Google Play dan Play Integrity serta mengunduh data Pro terenkripsi. Setelah aktif, fitur Pro berjalan offline dan dapat dipulihkan di perangkat yang menggunakan akun Google yang sama.</div>
+    <div class="note"><strong>Aktivasi, pembaruan &amp; penggunaan offline:</strong> membuka Pro memerlukan koneksi internet untuk memverifikasi pembelian Google Play dan Play Integrity serta mengunduh data Pro terenkripsi (dan kembali saat instal ulang, reset Keystore, atau pembaruan konten Pro). Setelah aktif, fitur Pro berjalan offline dan dapat dipulihkan di perangkat yang menggunakan akun Google yang sama.</div>
 
-    <h2>4. Harga, Pengembalian Dana, dan Hak Konsumen</h2>
-    <p>Harga dan pajak ditampilkan langsung di Google Play sebelum pembelian. Pembayaran dan pengembalian dana ditangani Google Play sesuai <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Kebijakan Pengembalian Dana Google Play</a>. Ketentuan ini tidak mengurangi hak wajib konsumen menurut hukum yang berlaku.</p>
+    <h2>4. Harga, Pengembalian Dana, dan Hak Penarikan UE/EEA</h2>
+    <p>Harga dan pajak ditampilkan langsung di Google Play sebelum pembelian. Pembayaran dan pengembalian dana ditangani Google Play sesuai <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Kebijakan Pengembalian Dana Google Play</a>.</p>
+    <p>Untuk konsumen UE/EEA (EU/EEA): dengan memulai pembukaan dan pengunduhan langsung konten digital Pro, Anda memahami bahwa penyediaan langsung dimulai saat pembelian sesuai pemberitahuan pembayaran Google Play. Ketentuan ini tidak mengurangi hak wajib konsumen menurut hukum yang berlaku.</p>
 
     <h2>5. Hak Kekayaan Intelektual dan Lisensi Sumber Terbuka</h2>
     <p>Kode, desain, diagram, steman, dan data musik merupakan kekayaan intelektual Lorenzo Zanini. Pustaka, sampel audio, atau font sumber terbuka yang disertakan tetap tunduk pada lisensinya masing-masing di menu Pengaturan aplikasi.</p>
 
     <h2>6. Privasi</h2>
-    <p>Aplikasi ini bebas akun, bebas iklan, dan bebas pelacakan. Detail lengkap tersedia di <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#id">Kebijakan Privasi</a> kami.</p>
+    <p>Aplikasi ini bebas akun, bebas iklan, dan bebas pelacakan. Detail lengkap tentang data lokal, izin, pemeriksaan Google Play Billing, dan verifikasi Pro tersedia di <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#id">Kebijakan Privasi</a> kami.</p>
 
     <h2>7. Penafian dan Batasan Tanggung Jawab</h2>
     <p>Aplikasi disediakan “sebagaimana adanya” sebagai alat bantu dan referensi musik. Sejauh diizinkan oleh hukum yang berlaku, pengembang tidak bertanggung jawab atas kerugian tidak langsung atau konsekuensial akibat penggunaan aplikasi.</p>
@@ -523,16 +529,17 @@
 
     <h2>3. निःशुल्क सुविधाएँ और एक बार की Pro खरीदारी</h2>
     <p>ऐप में निःशुल्क मूल सुविधाएँ और एक वैकल्पिक एकमुश्त अपग्रेड, <strong>Accordario Pro</strong> (<code>accordario_pro</code>), शामिल है, जिसे पूरी तरह <strong>Google Play Billing</strong> द्वारा संसाधित किया जाता है। इसमें कोई सब्सक्रिप्शन या आवर्ती शुल्क नहीं है।</p>
-    <div class="note"><strong>एक बार का सक्रियण और ऑफ़लाइन उपयोग:</strong> Pro को अनलॉक करने के लिए पहली बार इंटरनेट कनेक्शन आवश्यक है ताकि Google Play खरीदारी व Play Integrity की पुष्टि करके एन्क्रिप्टेड Pro डेटा डाउनलोड किया जा सके। इसके बाद Pro ऑफ़लाइन काम करता है और उसी Google खाते वाले डिवाइस पर पुनर्स्थापित किया जा सकता है।</div>
+    <div class="note"><strong>सक्रियण, अपडेट और ऑफ़लाइन उपयोग:</strong> Pro को अनलॉक करने के लिए Google Play खरीदारी व Play Integrity की पुष्टि करके एन्क्रिप्टेड Pro डेटा डाउनलोड करने हेतु इंटरनेट कनेक्शन आवश्यक है (और पुनः इंस्टॉल, Keystore रीसेट या Pro सामग्री अपडेट होने पर पुनः)। इसके बाद Pro ऑफ़लाइन काम करता है और उसी Google खाते वाले डिवाइस पर पुनर्स्थापित किया जा सकता है।</div>
 
-    <h2>4. मूल्य, रिफ़ंड और उपभोक्ता अधिकार</h2>
-    <p>खरीदारी से पहले मूल्य और लागू कर सीधे Google Play पर दिखाए जाते हैं। भुगतान और रिफ़ंड <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play रिफ़ंड नीति</a> के अनुसार संभाले जाते हैं। ये शर्तें लागू कानून के अंतर्गत आपके अनिवार्य उपभोक्ता अधिकारों को प्रभावित नहीं करतीं।</p>
+    <h2>4. मूल्य, रिफ़ंड और EU/EEA वापसी का अधिकार</h2>
+    <p>खरीदारी से पहले मूल्य और लागू कर सीधे Google Play पर दिखाए जाते हैं। भुगतान और रिफ़ंड <a class="mail" href="https://support.google.com/googleplay/answer/2479637">Google Play रिफ़ंड नीति</a> के अनुसार संभाले जाते हैं।</p>
+    <p>EU/EEA उपभोक्ताओं के लिए: Pro डिजिटल सामग्री का तत्काल अनलॉक और डाउनलोड शुरू करके आप स्वीकार करते हैं कि Google Play की चेकआउट सूचना के अनुसार आपूर्ति तुरंत शुरू हो जाती है। ये शर्तें लागू कानून के अंतर्गत आपके अनिवार्य उपभोक्ता अधिकारों को प्रभावित नहीं करतीं।</p>
 
     <h2>5. बौद्धिक संपदा और ओपन सोर्स लाइसेंस</h2>
     <p>ऐप का कोड, डिज़ाइन, आरेख, ट्यूनिंग और संगीत डेटा Lorenzo Zanini की बौद्धिक संपदा हैं। ऐप में शामिल ओपन सोर्स लाइब्रेरी, ऑडियो सैंपल या फ़ॉन्ट अपने संबंधित लाइसेंसों के अधीन हैं, जो ऐप की सेटिंग्स में सूचीबद्ध हैं।</p>
 
     <h2>6. गोपनीयता</h2>
-    <p>ऐप में कोई खाता, विज्ञापन या ट्रैकिंग नहीं है। पूरी जानकारी के लिए हमारी <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#hi">गोपनीयता नीति</a> पढ़ें।</p>
+    <p>ऐप में कोई खाता, विज्ञापन या ट्रैकिंग नहीं है। स्थानीय डेटा, अनुमतियों, Google Play Billing जाँच और Pro सत्यापन की पूरी जानकारी के लिए हमारी <a class="mail" href="https://lollo1187.github.io/docs/privacy-policy.html#hi">गोपनीयता नीति</a> पढ़ें।</p>
 
     <h2>7. अस्वीकरण और दायित्व की सीमा</h2>
     <p>ऐप को संगीत अभ्यास और संदर्भ उपकरण के रूप में “जैसा है” आधार पर प्रदान किया जाता है। लागू कानून द्वारा अनुमत अधिकतम सीमा तक, डेवलपर ऐप के उपयोग से होने वाले किसी भी अप्रत्यक्ष या परिणामी नुकसान के लिए उत्तरदायी नहीं होगा।</p>
@@ -648,10 +655,16 @@
     if (updateUrl) {
       try {
         const url = new URL(location.href);
-        url.searchParams.set('lang', effective);
-        url.hash = showAll ? '' : '#' + effective;
-        history.replaceState(null, '', url.toString());
-      } catch (_) {}
+        url.searchParams.delete('lang');
+        url.hash = showAll ? '#all' : '#' + effective;
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
+      } catch (_) {
+        try {
+          history.replaceState(null, '', location.pathname + (showAll ? '#all' : '#' + effective));
+        } catch (_2) {
+          location.hash = showAll ? 'all' : effective;
+        }
+      }
     }
   }
 
