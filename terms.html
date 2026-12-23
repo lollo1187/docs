@@ -682,7 +682,8 @@
     if (h) applyLang(h, true);
   });
 
-  applyLang(detectLang(), false);
+  const initial = detectLang();
+  applyLang(initial, true);
 })();
 </script>
 </body>
